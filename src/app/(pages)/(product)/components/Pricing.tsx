@@ -15,7 +15,6 @@ const plans = [
                 name: "Account Management",
                 subFeatures: [
                     { text: "1 LinkedIn Account" },
-                    { text: "1 Workspace" },
                     { text: "1 Active Campaign" }
                 ]
             },
@@ -49,7 +48,6 @@ const plans = [
                 name: "Account Management",
                 subFeatures: [
                     { text: "3 LinkedIn Accounts" },
-                    { text: "Multi-workspace" },
                     { text: "Unlimited Campaigns" },
                 ]
             },
@@ -57,7 +55,6 @@ const plans = [
             {
                 name: "AI & Automation",
                 subFeatures: [
-                    { text: "AI Workspace" },
                     { text: "Advanced AI Personalization" },
                     { text: "Sequence Branching" }
                 ]
@@ -84,8 +81,7 @@ const plans = [
             {
                 name: "Organization",
                 subFeatures: [
-                    { text: "Unlimited LinkedIn Accounts" },
-                    { text: "Unlimited Workspaces" },
+                    { text: "7 LinkedIn Accounts" },
                 ]
             },
 

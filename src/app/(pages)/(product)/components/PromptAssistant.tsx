@@ -34,9 +34,9 @@ Competitive Positioning (/compare/*):
 - vs. Apollo.io & Sales Navigator: Automates the multi-step outreach execution and conversation triage that database tools leave manual.
 
 Pricing & Plans (/pricing):
-- Starter: $21/mo ($15/mo billed annually) - 1 account, 1 workspace, 1 active campaign, Convobox, basic analytics, Zapier CRM sync.
-- Growth: $59/mo ($49/mo billed annually) - 3 accounts, multi-workspace, unlimited campaigns, advanced AI, native CRM sync.
-- Enterprise: $129/mo ($99/mo billed annually) - Unlimited accounts & workspaces, custom AI workflows, API/webhooks, dedicated manager.
+- Starter: $21/mo ($15/mo billed annually) - 1 account, 1 active campaign, Convobox, basic analytics, Zapier CRM sync.
+- Growth: $59/mo ($49/mo billed annually) - 3 accounts, unlimited campaigns, advanced AI, native CRM sync.
+- Enterprise: $129/mo ($99/mo billed annually) - 7 accounts, custom AI workflows, API/webhooks, dedicated manager.
 - All plans include a 14-day free trial with full feature access.
 
 Integrations & API (/resources/api-documentation):

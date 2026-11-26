@@ -113,17 +113,17 @@ All plans include a free trial with full feature access. Billed monthly or annua
 ### Starter Plan
 - **Price**: $21/month ($15/month billed annually)
 - **Target**: Individuals and solo founders starting LinkedIn outbound.
-- **Includes**: 1 LinkedIn Account, 1 Workspace, 1 Active Campaign, AI Outreach Writer, Prospect Discovery, Basic Analytics, Convobox Unified Inbox, Zapier CRM Sync.
+- **Includes**: 1 LinkedIn Account, 1 Active Campaign, AI Outreach Writer, Prospect Discovery, Basic Analytics, Convobox Unified Inbox, Zapier CRM Sync.
 
 ### Growth Plan (Most Popular)
 - **Price**: $59/month ($49/month billed annually)
 - **Target**: High-velocity sales teams and growing businesses.
-- **Includes**: 3 LinkedIn Accounts, Multi-Workspace Access, Unlimited Campaigns, Advanced AI Personalization, Sequence Branching, AI Health Monitoring, Native CRM Sync, API Access, Priority Support.
+- **Includes**: 3 LinkedIn Accounts, Unlimited Campaigns, Advanced AI Personalization, Sequence Branching, AI Health Monitoring, Native CRM Sync, API Access, Priority Support.
 
 ### Enterprise Plan
 - **Price**: $129/month ($99/month billed annually)
 - **Target**: Large sales organizations, agencies, and enterprise revenue teams.
-- **Includes**: Unlimited LinkedIn Accounts, Unlimited Workspaces, Custom AI Workflows, Custom Automation Logic, Native CRM Sync + Webhooks, SSO / SAML Authentication, Audit Logs & Compliance, Dedicated Success Manager.
+- **Includes**: 7 LinkedIn Accounts, Custom AI Workflows, Custom Automation Logic, Native CRM Sync + Webhooks, SSO / SAML Authentication, Audit Logs & Compliance, Dedicated Success Manager.
 
 - Pricing Details: https://networkup.io/pricing
 

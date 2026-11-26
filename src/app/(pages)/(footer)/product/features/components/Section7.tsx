@@ -50,8 +50,8 @@ export default function Section7() {
                             width={1100}
                             height={800}
                             className="w-full h-auto object-contain transition-transform duration-300 hover:scale-[1.01]"
-                  sizes="(max-width: 768px) 48px, 96px"
-                />
+                            sizes="(max-width: 768px) 100vw, 700px"
+                        />
 
                         {/* Bottom Action Link */}
                         <div className="mt-6 pt-4 border-t border-gray-100 w-full flex items-center justify-start">
@@ -103,8 +103,8 @@ export default function Section7() {
                             width={1100}
                             height={800}
                             className="w-full h-auto object-contain transition-transform duration-300 hover:scale-[1.01]"
-                  sizes="(max-width: 768px) 48px, 96px"
-                />
+                            sizes="(max-width: 768px) 100vw, 700px"
+                        />
 
                         {/* Bottom Action Link */}
                         <div className="mt-6 pt-4 border-t border-gray-100 w-full flex items-center justify-start">

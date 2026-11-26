@@ -11,7 +11,7 @@ const details = [
         feature: "LinkedIn Accounts",
         starter: "1",
         growth: "3",
-        enterprise: "Unlimited"
+        enterprise: "7"
     },
     {
         topic: "Account Management",

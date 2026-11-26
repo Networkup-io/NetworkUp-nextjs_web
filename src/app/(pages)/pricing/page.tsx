@@ -79,7 +79,7 @@ export default function PricingSection() {
                 "priceValidUntil": "2027-12-31",
                 "availability": "https://schema.org/InStock",
                 "url": "https://networkup.io/pricing",
-                "description": "For agencies and large sales organizations. Unlimited accounts, custom AI workflows, SSO, dedicated success manager."
+                "description": "For agencies and large sales organizations. 7 LinkedIn accounts, custom AI workflows, SSO, dedicated success manager."
             }
         ]
     };

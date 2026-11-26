@@ -88,17 +88,17 @@ NetworkUp offers transparent pricing with no hidden onboarding fees or setup cos
 ### Starter Plan
 - **Price**: $21/month ($15/month when billed annually — 28% savings)
 - **Target Audience**: Solo entrepreneurs, independent recruiters, and founders initiating outreach.
-- **Features**: 1 LinkedIn account, 1 workspace, 1 active campaign, AI Outreach Writer, prospect discovery, Convobox inbox, Zapier sync, standard support.
+- **Features**: 1 LinkedIn account, 1 active campaign, AI Outreach Writer, prospect discovery, Convobox inbox, Zapier sync, standard support.
 
 ### Growth Plan (Most Popular)
 - **Price**: $59/month ($49/month when billed annually)
 - **Target Audience**: High-velocity sales teams, agency pods, and growing startups.
-- **Features**: 3 LinkedIn accounts, multi-workspace support, unlimited campaigns, sequence branching, AI health monitoring, predictive simulation, native CRM sync (HubSpot, Salesforce), priority support.
+- **Features**: 3 LinkedIn accounts, unlimited campaigns, sequence branching, AI health monitoring, predictive simulation, native CRM sync (HubSpot, Salesforce), priority support.
 
 ### Enterprise Plan
 - **Price**: $129/month ($99/month when billed annually)
 - **Target Audience**: Large sales organizations, recruiting firms, and lead generation agencies.
-- **Features**: Unlimited LinkedIn accounts, unlimited client workspaces, custom AI workflows, dedicated residential proxy pools, SSO / SAML authentication, audit logging, dedicated account manager.
+- **Features**: 7 LinkedIn accounts, custom AI workflows, dedicated residential proxy pools, SSO / SAML authentication, audit logging, dedicated account manager.
 
 ---
 
