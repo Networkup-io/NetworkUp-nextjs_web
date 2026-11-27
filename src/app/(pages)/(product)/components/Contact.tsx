@@ -177,7 +177,12 @@ export default function Contact() {
                         <div className="p-6 sm:p-10 flex flex-col flex-grow justify-between -mt-12">
 
                             <div className="space-y-4">
-                                <Link href="" className="flex items-center justify-center gap-2 bg-gradient-to-b from-[#b2ff7a] to-[#7ceb2a] text-[#0b2f16] font-extrabold text-sm py-4 px-6 rounded-2xl hover:scale-[1.01] transition-all">
+                                <Link
+                                    href="https://calendly.com/networkup-io/30min"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center justify-center gap-2 bg-gradient-to-b from-[#b2ff7a] to-[#7ceb2a] text-[#0b2f16] font-extrabold text-sm py-4 px-6 rounded-2xl hover:scale-[1.01] transition-all"
+                                >
                                     <span>Set up a demo online</span>
                                     <ArrowRight size={16} />
                                 </Link>

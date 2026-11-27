@@ -41,10 +41,13 @@ export async function POST(req: Request) {
     const toEmail = process.env.CONTACT_TO_EMAIL || "support@networkup.io";
 
     if (!pass) {
-      console.error("Missing SMTP_PASS in environment variables.");
+      console.error(
+        "CRITICAL: SMTP_PASS is missing in environment variables. If running in production (e.g. Vercel), configure SMTP_PASS in project settings."
+      );
       return NextResponse.json(
         {
-          error: "Email server configuration is incomplete (SMTP_PASS missing). Please configure your .env.local file.",
+          error:
+            "Email service is temporarily unavailable due to missing server credentials (SMTP_PASS). Please try again shortly or contact support@networkup.io directly.",
         },
         { status: 500 }
       );
@@ -58,6 +61,9 @@ export async function POST(req: Request) {
         user,
         pass,
       },
+      connectionTimeout: 10000, // 10s connection timeout
+      greetingTimeout: 10000,
+      socketTimeout: 15000,
     });
 
     const selectedInquiry = inquiryType || "Sales Inquiry";
