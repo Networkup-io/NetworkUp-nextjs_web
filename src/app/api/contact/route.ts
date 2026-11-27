@@ -37,7 +37,7 @@ export async function POST(req: Request) {
     const port = Number(process.env.SMTP_PORT) || 465;
     const secure = process.env.SMTP_SECURE !== "false"; // true for 465, false for 587
     const user = process.env.SMTP_USER || "support@networkup.io";
-    const pass = process.env.SMTP_PASS || "Net@32145";
+    const pass = process.env.SMTP_PASS;
     const toEmail = process.env.CONTACT_TO_EMAIL || "support@networkup.io";
 
     if (!pass) {
