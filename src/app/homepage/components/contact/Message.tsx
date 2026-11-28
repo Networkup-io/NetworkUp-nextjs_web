@@ -350,7 +350,11 @@ export default function Message({ onClose, onNavigateToHome }: MessageProps) {
     const messagesEndRef = useRef<HTMLDivElement>(null);
 
     const scrollToBottom = () => {
-        messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+        if (typeof window !== "undefined") {
+            window.requestAnimationFrame(() => {
+                messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+            });
+        }
     }
 
     useEffect(() => {
