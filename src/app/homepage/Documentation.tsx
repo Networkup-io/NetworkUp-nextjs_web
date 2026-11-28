@@ -144,6 +144,7 @@ export default function Documentation({
                                         <div className="flex flex-row items-center gap-x-3">
                                             <button
                                                 type="button"
+                                                aria-label={isOpen ? `Collapse: ${doc.question}` : `Expand: ${doc.question}`}
                                                 className={`text-xl sm:text-2xl ${isOpen ? 'text-[#f7fee7]' : 'text-[#a3e635]'} font-bold rounded-full ${isOpen ? 'bg-[#a3e635]' : 'bg-[#f7fee7]'} transition-colors duration-200 flex items-center justify-center shrink-0 w-8 h-8`}
                                                 aria-expanded={isOpen}
                                             >
@@ -155,6 +156,7 @@ export default function Documentation({
                                         </div>
                                         <button
                                             type="button"
+                                            aria-label={isOpen ? `Collapse FAQ answer for: ${doc.question}` : `Expand FAQ answer for: ${doc.question}`}
                                             className={`text-sm ${isOpen ? 'text-[#a3e635]' : 'text-[#9ca3af]'} transform transition-colors duration-200 group-hover:text-[#004900]/60 flex items-center justify-center shrink-0 w-8 h-8`}
                                             aria-expanded={isOpen}
                                         >

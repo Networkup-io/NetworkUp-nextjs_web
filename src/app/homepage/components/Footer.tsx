@@ -109,7 +109,7 @@ export default function Footer() {
                                     style={{ height: "auto" }}
                   sizes="(max-width: 768px) 32px, 48px"
                 />
-                                <span className="text-xl font-bold text-[#689e24] font-[family-name:var(--font-comfortaa)] scale-120">
+                                <span className="text-xl font-bold text-[#3d6f19] font-[family-name:var(--font-comfortaa)] scale-120">
                                     NetworkUp<span className="font-normal">.io</span>
                                 </span>
                             </div>
@@ -120,9 +120,9 @@ export default function Footer() {
 
                             {/* Newsletter */}
                             <div className="mb-8">
-                                <h4 className="text-[10px] font-bold text-[#71d400] tracking-wider uppercase mb-4">
+                                <p className="text-[10px] font-bold text-[#2e5b13] tracking-wider uppercase mb-4">
                                     Stay Updated With Growth Insights
-                                </h4>
+                                </p>
                                 <div className="flex flex-row items-center justify-between gap-1 sm:gap-2.5 w-full py-2">
                                     {flowChart.map((object, index) => {
                                         const IconComponent = object.icon;
@@ -162,7 +162,11 @@ export default function Footer() {
                                         );
                                     })}
                                 </div>
-                                <Link href="https://app.networkup.io/#/login" className="w-full my-3 inline-flex items-center justify-center bg-gradient-to-b from-[#b6ff80] to-[#7ceb2a] text-[#000000] font-bold text-sm sm:text-base py-3 px-10 rounded-2xl hover:scale-[1.03] transition-all duration-200">
+                                <Link
+                                    href="https://app.networkup.io/#/login"
+                                    aria-label="Start Free Trial on NetworkUp App"
+                                    className="w-full my-3 inline-flex items-center justify-center bg-gradient-to-b from-[#b6ff80] to-[#7ceb2a] text-[#000000] font-bold text-sm sm:text-base py-3 px-10 rounded-2xl hover:scale-[1.03] transition-all duration-200"
+                                >
                                     Start Free Trial ➜
                                 </Link>
 

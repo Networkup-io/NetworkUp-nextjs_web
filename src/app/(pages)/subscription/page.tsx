@@ -141,11 +141,13 @@ export default function Pricing() {
                     <div className="flex flex-row items-center mt-10 gap-3 mb-10">
                         <span className="text-[#68c617] font-bold text-sm sm:text-base leading-relaxed">Monthly</span>
                         <span>
-                            <label className="relative inline-block w-[50px] h-[26px] cursor-pointer">
+                            <label htmlFor="myToggle-sub" className="relative inline-block w-[50px] h-[26px] cursor-pointer">
+                                <span className="sr-only">Toggle between monthly and yearly billing</span>
                                 <input
                                     type="checkbox"
-                                    id="myToggle"
+                                    id="myToggle-sub"
                                     role="switch"
+                                    aria-label="Toggle between monthly and yearly billing"
                                     className="sr-only peer"
                                     onClick={switchBilling}
                                 />

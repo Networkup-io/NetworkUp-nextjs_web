@@ -228,14 +228,26 @@ export default function DashboardPreview() {
                     />
                   </div>
 
-                  <button className="relative p-1 text-gray-600 hover:text-black bg-white rounded-lg border border-gray-200 shadow-sm transition">
+                  <button
+                    type="button"
+                    aria-label="Notifications"
+                    className="relative p-1 text-gray-600 hover:text-black bg-white rounded-lg border border-gray-200 shadow-sm transition"
+                  >
                     <Bell size={11} />
                     <span className="absolute top-0.5 right-0.5 w-1.5 h-1.5 bg-lime-500 rounded-full"></span>
                   </button>
-                  <button className="p-1 text-gray-600 hover:text-black bg-white rounded-lg border border-gray-200 shadow-sm transition">
+                  <button
+                    type="button"
+                    aria-label="AI Assistant Bot"
+                    className="p-1 text-gray-600 hover:text-black bg-white rounded-lg border border-gray-200 shadow-sm transition"
+                  >
                     <Bot size={11} />
                   </button>
-                  <button className="p-1 text-gray-600 hover:text-black bg-white rounded-lg border border-gray-200 shadow-sm transition">
+                  <button
+                    type="button"
+                    aria-label="Help & Documentation"
+                    className="p-1 text-gray-600 hover:text-black bg-white rounded-lg border border-gray-200 shadow-sm transition"
+                  >
                     <HelpCircle size={11} />
                   </button>
                 </div>
@@ -704,11 +716,19 @@ export default function DashboardPreview() {
                   <div className="flex items-center justify-between border-t border-gray-100 pt-1.5 mt-1.5 text-[8.5px] text-gray-400">
                     <span>Showing 4 of 12 active campaigns</span>
                     <div className="flex items-center gap-1.5">
-                      <button className="p-0.5 rounded border border-gray-200 hover:bg-gray-50 transition text-gray-600">
+                      <button
+                        type="button"
+                        aria-label="Previous Page"
+                        className="p-0.5 rounded border border-gray-200 hover:bg-gray-50 transition text-gray-600"
+                      >
                         <ChevronLeft size={10} />
                       </button>
                       <span className="font-semibold text-gray-700">Page 1 of 3</span>
-                      <button className="p-0.5 rounded border border-gray-200 hover:bg-gray-50 transition text-gray-600">
+                      <button
+                        type="button"
+                        aria-label="Next Page"
+                        className="p-0.5 rounded border border-gray-200 hover:bg-gray-50 transition text-gray-600"
+                      >
                         <ChevronRight size={10} />
                       </button>
                     </div>
@@ -740,7 +760,7 @@ export default function DashboardPreview() {
                 />
                 </motion.div>
                 <h2 className="font-bold text-white text-lg text-center mb-0.5 leading-tight">Ask NetworkUp.io Anything</h2>
-                <h4 className="text-[#71946b] text-[10.5px] text-center max-w-[320px] mx-auto mb-3 leading-tight">Generate leads, optimize campaigns, or research any target account in seconds.</h4>
+                <p className="text-[#71946b] text-[10.5px] text-center max-w-[320px] mx-auto mb-3 leading-tight">Generate leads, optimize campaigns, or research any target account in seconds.</p>
               </div>
               <motion.div
                 className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-1.5"

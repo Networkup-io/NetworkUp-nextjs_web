@@ -372,6 +372,8 @@ export default function PromptAssistant() {
                                         onChange={(e) => setPrompt(e.target.value)}
                                     />
                                     <button
+                                        type="button"
+                                        aria-label="Generate AI prompt response"
                                         onClick={handleSend}
                                         className="absolute right-3 bg-[#7ceb2a] text-[#447000] h-10 w-10 flex items-center justify-center rounded-xl shadow-[0_4px_12px_rgba(163,230,53,0.3)] transition-transform duration-200 hover:scale-105 cursor-pointer"
                                     >

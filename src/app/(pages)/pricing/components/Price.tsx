@@ -131,11 +131,13 @@ export default function Price() {
                     <div className="flex flex-row items-center mt-5 gap-3">
                         <span className="text-black font-bold text-sm sm:text-base leading-relaxed">Monthly</span>
                         <span>
-                            <label className="relative inline-block w-[50px] h-[26px] cursor-pointer">
+                            <label htmlFor="myToggle-price" className="relative inline-block w-[50px] h-[26px] cursor-pointer">
+                                <span className="sr-only">Toggle between monthly and yearly billing</span>
                                 <input
                                     type="checkbox"
-                                    id="myToggle"
+                                    id="myToggle-price"
                                     role="switch"
+                                    aria-label="Toggle between monthly and yearly billing"
                                     className="sr-only peer"
                                     onClick={switchBilling}
                                 />
@@ -148,7 +150,7 @@ export default function Price() {
                             </label>
                         </span>
                         <span className="text-[#253a00] text-sm sm:text-base font-bold leading-relaxed">Yearly</span>
-                        <span className="text-[#689e24] text-sm md:text-md font-bold leading-relaxed">(20% OFF)</span>
+                        <span className="text-[#3d6f19] text-sm md:text-md font-bold leading-relaxed">(20% OFF)</span>
                     </div>
 
                 </div>
@@ -227,6 +229,7 @@ export default function Price() {
                             {/* Button */}
                             <Link
                                 href="/subscription"
+                                aria-label={`${plan.buttonText} for ${plan.name} Plan`}
                                 className={`w-full text-center py-4 px-6 rounded-2xl font-bold text-sm tracking-wide transition-all duration-200 ${plan.popular ? "bg-gradient-to-b from-[#e2f7c1] to-[#8bdd0a] hover:bg-[#68c617] text-[#031d10] shadow-[0_4px_12px_rgba(118,225,27,0.25)] hover:scale-[1.01]" : "bg-white border border-[#7d7d7d] text-[#1f1f1f] hover:bg-zinc-50 hover:border-zinc-300"
                                     }`}
                             >
