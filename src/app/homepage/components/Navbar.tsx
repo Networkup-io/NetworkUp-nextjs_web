@@ -69,7 +69,7 @@ export default function Navbar() {
                                             href={item.path}
                                             title={item.label}
                                             className={`text-[10px] lg:text-[15px] font-bold transition-all duration-200 pb-0.5 ${isActive
-                                                ? "text-[#76e11b] border-b-2 border-black/60" : "text-gray-600 hover:text-[#356221] border-b-2 border-transparent"
+                                                ? "text-[#356221] border-b-2 border-black/60" : "text-gray-600 hover:text-[#356221] border-b-2 border-transparent"
                                                 }`}
                                         >
                                             {item.label}

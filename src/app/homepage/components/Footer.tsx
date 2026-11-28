@@ -145,7 +145,7 @@ export default function Footer() {
                   sizes="(max-width: 768px) 32px, 48px"
                 />
                                                     </div>
-                                                    <h4 className="text-[9px] sm:text-xs text-[#6b7280] font-semibold lg:font-normal leading-tight">{object.title}</h4>
+                                                    <p className="text-[9px] sm:text-xs text-[#6b7280] font-semibold lg:font-normal leading-tight">{object.title}</p>
                                                 </motion.div>
                                                 {index !== flowChart.length - 1 && (
                                                     <motion.div
