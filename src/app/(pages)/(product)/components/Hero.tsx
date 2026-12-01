@@ -9,7 +9,7 @@ export default function Hero() {
                 {/* Badge */}
                 <div className="w-350 mb-8 rounded-full border border-[#71e300]/20 bg-[#71e300]/10 px-6 py-2 text-sm font-medium text-[#041c11]">
                     <span className="mr-2 text-[#71e300]">●</span>
-                    AI-Powered Linkedin Growth Platform
+                    AI-Powered LinkedIn Growth Platform
                 </div>
 
                 {/* Heading */}
@@ -29,29 +29,26 @@ export default function Hero() {
                 </p>
 
                 {/* CTA Buttons */}
-                <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mt-10">
                     <Link
                         href="https://app.networkup.io/#/login"
                         title="Get Started Free with NetworkUp LinkedIn Outreach Automation"
                         aria-label="Get Started Free with NetworkUp LinkedIn Outreach Automation"
+                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-transparent bg-gradient-to-b from-[#caff95] to-[#71e300] px-8 py-4 text-sm font-semibold leading-none text-[#041c11] shadow-md transition hover:bg-lime-500"
                     >
-                        <div className="flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#caff95] to-[#71e300] px-8 py-4 text-sm font-semibold text-[#041c11] shadow-md transition hover:bg-lime-500">
-                            Get Started Free
-                            <ArrowRight size={18} strokeWidth={3} />
-                        </div>
+                        Get Started Free
+                        <ArrowRight size={18} strokeWidth={3} />
                     </Link>
 
                     <Link
                         href="https://app.networkup.io/#/login"
                         title="Watch NetworkUp Platform Demo"
                         aria-label="Watch NetworkUp Platform Demo"
-                        className="flex items-center gap-2 rounded-xl border border-[#c9d2c4] bg-white px-8 py-4 text-sm font-bold text-[#1d1b20] transition hover:bg-gray-100"
+                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#c9d2c4] bg-white px-8 py-4 text-sm font-bold leading-none text-[#1d1b20] transition hover:bg-gray-100"
                     >
                         <PlayCircle size={18} strokeWidth={3} />
                         Watch Demo
                     </Link>
-
                 </div>
 
                 {/* Trust Section */}

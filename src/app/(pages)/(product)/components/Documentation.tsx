@@ -11,7 +11,7 @@ const documents = [
     },
     {
         "question": "How does AI improve my LinkedIn outreach campaigns?",
-        "answer": "NetworkUp.io uses AI to analyze your campaigns, suggest better messaging stratagies, identify the best outreach timings, and recommend optimization oppurtunities. Our AI features help improve connection rates, response rates, and overall campaign performance.",
+        "answer": "NetworkUp.io uses AI to analyze your campaigns, suggest better messaging strategies, identify the best outreach timings, and recommend optimization opportunities. Our AI features help improve connection rates, response rates, and overall campaign performance.",
     },
     {
         "question": "Can I create automated LinkedIn campaigns with NetworkUp.io?",
@@ -43,7 +43,7 @@ const documents = [
     },
     {
         "question": "Does NetworkUp perform actions on my LinkedIn account without my control?",
-        "answer": "NetworkUp only performs actions configured through your campaigns and automation settings. You remain in control of wht is enabled."
+        "answer": "NetworkUp only performs actions configured through your campaigns and automation settings. You remain in control of what is enabled."
     },
     {
         "question": "Can NetworkUp guarantee that my LinkedIn account will never be restricted?",

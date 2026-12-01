@@ -3,32 +3,36 @@ import Link from "next/link";
 
 export default function Section1() {
     return (
-        <section>
-            <div className="w-full bg-white max-w-9xl mx-auto p-10 flex flex-col items-center justify-center gap-y-6">
-                <div className="uppercase text-[#191C1E] text-sm px-4 py-2 rounded-full bg-[#E0E3E5] flex flex-row items-center justify-center gap-x-2">
-                    <SmartphoneNfc size={20} className="stroke-[#406900]" />
-                    LinkedIn Outreach Automation
+        <section className="w-full bg-white">
+            <div className="w-full max-w-5xl mx-auto px-4 sm:px-8 pt-12 pb-10 sm:pt-16 sm:pb-14 flex flex-col items-center justify-center text-center">
+                <div className="inline-flex items-center justify-center gap-x-2 uppercase tracking-wider text-xs font-semibold text-[#191C1E] px-4 py-1.5 rounded-full bg-[#E0E3E5]/80">
+                    <SmartphoneNfc size={16} className="stroke-[#406900] shrink-0" />
+                    <span>LinkedIn Outreach Automation</span>
                 </div>
-                <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-wide font-bold text-center w-full lg:max-w-[850px]">
-                    Reach the right people with outreach that feels<span className="text-[#316B00]"> personal.</span>
+
+                <h1 className="mt-6 text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-bold tracking-tight leading-[1.12] text-[#191C1E] w-full max-w-[820px]">
+                    Reach the right people with outreach that feels <span className="text-[#316B00]">personal.</span>
                 </h1>
-                <h3 className="text-xs sm:text-md md:text-lg  text-black/60 text-center w-full max-w-[750px]">
+
+                <p className="mt-5 text-sm sm:text-base md:text-lg text-[#414A34] leading-relaxed w-full max-w-[680px]">
                     NetworkUp helps you create personalized connection requests, dynamic follow-ups, and automate repetitive tasks. Manage every interaction from one unified workspace while keeping your pipeline full.
-                </h3>
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-4 my-3">
+                </p>
+
+                <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 w-full sm:w-auto">
                     <Link
                         href="https://app.networkup.io/#/login"
                         title="Start Free Trial with NetworkUp LinkedIn Outreach"
                         aria-label="Start Free Trial with NetworkUp LinkedIn Outreach"
-                        className="flex flex-row items-center justify-center bg-gradient-to-b from-[#BBFF89] to-[#7CEB2A] rounded-lg py-5 px-10 hover:bg-[#71EB34] hover:-translate-[2px] text-xl font-bold "
+                        className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-b from-[#BBFF89] to-[#7CEB2A] text-[#191C1E] rounded-xl py-3.5 px-7 text-base sm:text-lg font-bold shadow-xs hover:bg-[#71EB34] hover:-translate-y-0.5 transition-all"
                     >
-                        Start Free Trial <span><ArrowRightIcon size={20} /></span>
+                        <span>Start Free Trial</span>
+                        <ArrowRightIcon size={18} className="shrink-0" />
                     </Link>
                     <Link
                         href="/subscription"
                         title="See How NetworkUp Outreach Works"
                         aria-label="See How NetworkUp Outreach Works"
-                        className="bg-white rounded-lg py-5 px-10 text-xl font-bold border border-black hover:-translate-[2px]"
+                        className="w-full sm:w-auto inline-flex items-center justify-center bg-white text-[#191C1E] rounded-xl py-3.5 px-7 text-base sm:text-lg font-semibold border border-[#c0caae] hover:border-[#191C1E] hover:-translate-y-0.5 transition-all shadow-2xs"
                     >
                         See How Outreach Works
                     </Link>

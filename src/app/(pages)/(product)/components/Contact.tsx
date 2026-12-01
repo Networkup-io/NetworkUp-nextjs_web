@@ -38,9 +38,14 @@ export default function Contact() {
                 {/* Header */}
                 <div className="flex flex-col items-center text-center mb-20">
                     {/* Badge */}
-                    <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0a2100] text-[#8dfd3d] text-[10px] sm:text-[11px] font-bold uppercase tracking-wider mb-6">
+                    <Link
+                        href="/company/contact-us"
+                        title="Contact Our Team"
+                        aria-label="Contact Our Team"
+                        className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0a2100] text-[#8dfd3d] text-[10px] sm:text-[11px] font-bold uppercase tracking-wider mb-6 transition hover:opacity-90"
+                    >
                         <span>Contact Our Team</span>
-                    </div>
+                    </Link>
 
                     <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#191c1e] tracking-tight mb-6">
                         Ready to <span className="text-[#78e02b]">grow</span> your LinkedIn<br /> pipeline faster?
@@ -171,8 +176,8 @@ export default function Contact() {
                             width={600}
                             height={600}
                             className="w-full h-auto rounded-t-[2.25rem] block"
-                  sizes="(max-width: 768px) 100vw, 600px"
-                />
+                            sizes="(max-width: 768px) 100vw, 600px"
+                        />
 
                         <div className="p-6 sm:p-10 flex flex-col flex-grow justify-between -mt-12">
 

@@ -85,8 +85,8 @@ export default function DashboardPreview() {
             )}
 
             {/* Sidebar contained strictly inside Mockup Card */}
-            <aside className={`${isSidebarOpen ? "flex absolute inset-y-0 left-0 z-40 w-52 sm:w-56 shadow-2xl h-full" : "hidden"
-              } lg:relative lg:flex lg:w-50 bg-[#0c240f] text-white flex-col justify-between p-2.5 shrink-0 transition-all duration-300 h-full max-h-full overflow-hidden`}>
+            <aside className={`${isSidebarOpen ? "flex absolute inset-y-0 left-0 z-40 w-56 sm:w-60 shadow-2xl h-full" : "hidden"
+              } lg:relative lg:flex lg:w-54 bg-[#0c240f] text-white flex-col justify-between p-2.5 shrink-0 transition-all duration-300 h-full max-h-full overflow-hidden`}>
               <div className="flex-1 overflow-y-auto min-h-0 pr-1 select-none custom-scrollbar">
                 {/* Logo Section */}
                 <div className="flex items-center justify-between gap-1 mb-3.5 px-1 shrink-0">
@@ -115,73 +115,70 @@ export default function DashboardPreview() {
                 </div>
 
                 {/* Sidebar Links */}
-                <nav className="space-y-1">
-                  <div className="uppercase text-[9px] text-gray-300/50 pl-2 py-0.5" >Home</div>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-semibold transition-all bg-white/10 text-white shadow-[10px] ring-1 ring-white/10" onClick={() => setIsSidebarOpen(false)}>
-                    <LayoutDashboard size={11} className="text-lime-400" />
-                    Dashboard
+                <nav className="space-y-1.5">
+                  <div className="uppercase text-[9px] tracking-wider text-gray-300/60 px-2 pt-1 pb-0.5">Home</div>
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white/10 text-white shadow-[10px] ring-1 ring-white/10" onClick={() => setIsSidebarOpen(false)}>
+                    <LayoutDashboard size={13} className="text-lime-400 shrink-0" />
+                    <span>Dashboard</span>
                   </button>
-                  <button className="w-full flex items-start justify-between gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <div className="flex items-center gap-2">
-                      <Mail size={13} className="text-gray-400" />
+                  <button className="w-full flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <div className="flex items-center gap-2.5">
+                      <Mail size={13} className="text-gray-400 shrink-0" />
                       <span>ConvoBox</span>
                     </div>
-                    <span className="bg-lime-400/30 text-lime-300 text-[8px] px-1.5 py-0.5 -mt-0.5 rounded-full">24</span>
+                    <span className="bg-lime-400/30 text-lime-300 text-[8px] px-1.5 py-0.5 rounded-full">24</span>
                   </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <UserSearch size={13} className="text-gray-400" />
-                    Lead Finder
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <UserSearch size={13} className="text-gray-400 shrink-0" />
+                    <span>Lead Finder</span>
                   </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <Compass size={13} className="text-gray-400" />
-                    Discover
-                  </button>
-
-                  <div className="h-1.5" />
-                  <div className="uppercase text-[9px] text-gray-300/50 pl-2" >Automation</div>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <Rocket size={13} className="text-gray-400" />
-                    Campaigns
-                  </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <FaTools size={13} className="text-gray-400" />
-                    Ai Content Studio
-                  </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <TerminalSquare size={13} className="text-gray-400" />
-                    EngagementAutomation
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <Compass size={13} className="text-gray-400 shrink-0" />
+                    <span>Discover</span>
                   </button>
 
-                  <div className="h-1.5" />
-                  <div className="w-full flex gap-2 px-2 rounded-lg text-[9px] font-medium transition-all text-gray-300/50">
-                    <Sparkles size={13} className="text-gray-400" />
+                  <div className="uppercase text-[9px] tracking-wider text-gray-300/60 px-2 pt-3 pb-0.5">Automation</div>
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <Rocket size={13} className="text-gray-400 shrink-0" />
+                    <span>Campaigns</span>
+                  </button>
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <FaTools size={13} className="text-gray-400 shrink-0" />
+                    <span>Ai Content Studio</span>
+                  </button>
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <TerminalSquare size={13} className="text-gray-400 shrink-0" />
+                    <span className="whitespace-nowrap">Engagement Automation</span>
+                  </button>
+
+                  <div className="w-full flex items-center gap-2 px-2 pt-3 pb-0.5 text-[9px] tracking-wider font-medium text-gray-300/60">
+                    <Sparkles size={12} className="text-gray-400 shrink-0" />
                     <span>AI COPILOT</span>
                   </div>
-                  <button className="w-full flex items-start justify-between gap-0.5 px-2 py-1 rounded-lg text-[11px] font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <div className="flex items-center gap-2">
-                      <Bot size={13} className="text-gray-400" />
-                      <span className="-ml-1 text-xs" >AI Workspace</span>
+                  <button className="w-full flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <div className="flex items-center gap-2.5">
+                      <Bot size={13} className="text-gray-400 shrink-0" />
+                      <span>AI Workspace</span>
                     </div>
-                    <span className="bg-lime-400 text-black font-bold text-[8px] px-1 py-0.5 rounded-full">New</span>
+                    <span className="bg-lime-400 text-black font-bold text-[8px] px-1.5 py-0.5 rounded-full">New</span>
                   </button>
 
-                  <div className="h-1.5" />
-                  <div className="uppercase text-[9px] text-gray-300/50 pl-2" >Administration</div>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <Microchip size={13} className="text-gray-400" />
-                    Integration
+                  <div className="uppercase text-[9px] tracking-wider text-gray-300/60 px-2 pt-3 pb-0.5">Administration</div>
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <Microchip size={13} className="text-gray-400 shrink-0" />
+                    <span>Integration</span>
                   </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <Database size={13} className="text-gray-400" />
-                    Billing
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <Database size={13} className="text-gray-400 shrink-0" />
+                    <span>Billing</span>
                   </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <PlugZap size={13} className="text-gray-400" />
-                    API & Webhooks
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <PlugZap size={13} className="text-gray-400 shrink-0" />
+                    <span>API &amp; Webhooks</span>
                   </button>
-                  <button className="w-full flex items-center gap-2 px-2 py-1 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
-                    <Settings size={13} className="text-gray-400" />
-                    Settings
+                  <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
+                    <Settings size={13} className="text-gray-400 shrink-0" />
+                    <span>Settings</span>
                   </button>
                 </nav>
               </div>

@@ -150,8 +150,8 @@ export default function AIPersonalizationArticlePage() {
                                     width={40}
                                     height={40}
                                     className="w-10 h-10 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 48px, 96px"
-                />
+                                    sizes="(max-width: 768px) 48px, 96px"
+                                />
                                 <div>
                                     <div className="text-xs sm:text-sm font-bold text-[#181d13]">
                                         Vanshi Singh
@@ -172,8 +172,8 @@ export default function AIPersonalizationArticlePage() {
                                 height={380}
                                 className="w-full h-auto object-contain max-h-[380px]"
                                 priority
-                  sizes="(max-width: 768px) 100vw, 800px"
-                />
+                                sizes="(max-width: 768px) 100vw, 800px"
+                            />
                         </div>
                     </div>
                 </div>
@@ -211,8 +211,8 @@ export default function AIPersonalizationArticlePage() {
                         <div className="bg-[#f1f6e4] border border-[#8f8f8f]/15 rounded-2xl p-5 sm:p-6 shadow-xs flex flex-col justify-between">
                             <div className="flex items-center gap-2">
                                 <Image src="/footer/resources/blog/AI_Personalization/Red.webp" width={24} height={24} alt="Image" className="w-6 h-6 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 32px, 48px"
-                />
+                                    sizes="(max-width: 768px) 32px, 48px"
+                                />
                                 <span className="text-xs sm:text-sm font-bold text-[#dc2626]">
                                     Traditional Outreach
                                 </span>
@@ -226,8 +226,8 @@ export default function AIPersonalizationArticlePage() {
                         <div className="bg-[#f1f6e4] border border-[#8f8f8f]/15 rounded-2xl p-5 sm:p-6 shadow-xs flex flex-col justify-between">
                             <div className="flex items-center gap-2">
                                 <Image src="/footer/resources/blog/AI_Personalization/Tick.webp" width={24} height={24} alt="Image" className="w-6 h-6 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 32px, 48px"
-                />
+                                    sizes="(max-width: 768px) 32px, 48px"
+                                />
                                 <span className="text-xs sm:text-sm font-bold text-[#181d13]">
                                     AI-Personalized Outreach
                                 </span>
@@ -254,8 +254,8 @@ export default function AIPersonalizationArticlePage() {
                             <div>
                                 <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#dc2626] mb-3">
                                     <Image src="/footer/resources/blog/AI_Personalization/Red.webp" width={24} height={24} alt="Image" className="w-6 h-6 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 32px, 48px"
-                />
+                                        sizes="(max-width: 768px) 32px, 48px"
+                                    />
                                     <span>Generic Message</span>
                                 </div>
                                 <div className="bg-[#f9fafb] rounded-xl p-4 border border-[#f3f4f6] shadow-2xs">
@@ -271,8 +271,8 @@ export default function AIPersonalizationArticlePage() {
                             <div>
                                 <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#181d13] mb-3">
                                     <Image src="/footer/resources/blog/AI_Personalization/Tick.webp" width={24} height={24} alt="Image" className="w-6 h-6 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 32px, 48px"
-                />
+                                        sizes="(max-width: 768px) 32px, 48px"
+                                    />
                                     <span>Personalized Message</span>
                                 </div>
                                 <div className="bg-[#f9fafb] rounded-xl p-4 border border-[#e5e7eb] shadow-2xs">
@@ -421,8 +421,8 @@ export default function AIPersonalizationArticlePage() {
                                     width={40}
                                     height={40}
                                     className="w-10 h-10 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 48px, 96px"
-                />
+                                    sizes="(max-width: 768px) 48px, 96px"
+                                />
                                 <div>
                                     <div className="text-sm sm:text-base font-bold text-[#181d13]">
                                         Sarah Jenkins

@@ -81,8 +81,8 @@ export default function Section4() {
                             width={1800}
                             height={1800}
                             className="w-full h-auto object-contain"
-                  sizes="(max-width: 768px) 100vw, 700px"
-                />
+                            sizes="(max-width: 768px) 100vw, 700px"
+                        />
                     </div>
                 </div>
             </div>

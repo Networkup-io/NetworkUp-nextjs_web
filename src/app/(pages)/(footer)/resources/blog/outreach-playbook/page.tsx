@@ -146,8 +146,8 @@ export default function SaaSOutreachPlaybookArticlePage() {
                                     width={40}
                                     height={40}
                                     className="w-10 h-10 rounded-full object-cover shrink-0"
-                  sizes="(max-width: 768px) 48px, 96px"
-                />
+                                    sizes="(max-width: 768px) 48px, 96px"
+                                />
                                 <div>
                                     <div className="text-sm sm:text-lg font-bold text-[#181d13]">
                                         Aarav Tiwari
@@ -168,8 +168,8 @@ export default function SaaSOutreachPlaybookArticlePage() {
                                 height={380}
                                 className="w-full h-auto object-contain max-h-[380px]"
                                 priority
-                  sizes="(max-width: 768px) 100vw, 800px"
-                />
+                                sizes="(max-width: 768px) 100vw, 800px"
+                            />
                         </div>
                     </div>
                 </div>

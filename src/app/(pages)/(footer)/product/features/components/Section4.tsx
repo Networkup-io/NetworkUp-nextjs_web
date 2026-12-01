@@ -35,7 +35,7 @@ export default function Section4() {
 
                         {/* Description */}
                         <p className="text-[#414a34] text-sm sm:text-base lg:text-lg leading-relaxed mb-5 sm:mb-6 max-w-[430px]">
-                            Maintain a centralized, living database of your connections. Enrich profiles automatically, organize with customs tags, attach internal notes, and seamlessly associate leads with active outreach campaigns to track their journey.
+                            Maintain a centralized, living database of your connections. Enrich profiles automatically, organize with custom tags, attach internal notes, and seamlessly associate leads with active outreach campaigns to track their journey.
                         </p>
                     </motion.div>
 

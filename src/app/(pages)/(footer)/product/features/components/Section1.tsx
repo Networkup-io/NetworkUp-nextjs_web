@@ -12,7 +12,7 @@ export default function Section1() {
                     Everything you need to turn LinkedIn networking into <span className="text-[#316b00]">growth.</span>
                 </h2>
                 <h3 className="text-sm sm:text-md md:text-lg lg:text-xl text-[#414a34] text-center w-full max-w-[800px] px-5">
-                    Discover ideal prospects, organize you leads, automate connection workflows, and measure every outreach campaign-all from one unified workspace designed for high-growth teams.
+                    Discover ideal prospects, organize your leads, automate connection workflows, and measure every outreach campaign-all from one unified workspace designed for high-growth teams.
                 </h3>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-[#191c1e] my-5">
                     <Link href="https://app.networkup.io/#/login" className="bg-gradient-to-b from-[#b9ff85] to-[#7ceb2a] rounded-full py-5 px-10 hover:-translate-[2px] text-xl font-bold ">Start Free Trial</Link>
