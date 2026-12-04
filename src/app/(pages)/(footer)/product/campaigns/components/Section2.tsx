@@ -53,7 +53,7 @@ export default function Section2() {
         {
             number: "6.",
             title: "Monitor",
-            description: "Track acceptances, replies, and overall performance in real-time.",
+            description: "Track acceptances, replies, and overall performance in real time.",
             icon: ChartNoAxesCombinedIcon,
             hasArrow: true,
         },

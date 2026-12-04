@@ -57,7 +57,7 @@ const startupComparisonCards: ComparisonCardItem[] = [
         traditionalBadge: "TRADITIONAL",
         traditionalTitle: "Slow ICP & Messaging Validation",
         traditionalDescription:
-            "Test different audiences, messages and outreach sequences without rebuilding your entire outbound process.",
+            "Test different audiences, messages, and outreach sequences without rebuilding your entire outbound process.",
         advantageBadge: "NetworkUp Advantage",
         advantageDescription:
             "Build targeted campaigns, test messaging variations, and use campaign analytics to identify what resonates.",

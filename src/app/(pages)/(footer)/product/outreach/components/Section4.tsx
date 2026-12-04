@@ -106,7 +106,7 @@ export default function Section4() {
                                     <CheckCircle2 size={19} className="stroke-[#63c522] stroke-[2.2]" />
                                 </div>
                                 <div className="text-base sm:text-md text-left leading-snug">
-                                    <span className="text-[#0f172a] font-bold mr-1.5">{data.title}</span>
+                                    <span className="text-[#0f172a] font-bold mr-1.5">{data.title}</span>{" "}
                                     <span className="text-[#334155] font-medium">{data.content}</span>
                                 </div>
                             </div>

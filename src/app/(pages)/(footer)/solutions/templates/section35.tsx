@@ -43,15 +43,15 @@ export interface Section35TemplateProps {
 
 export const defaultMarketingChecklist: MarketingChecklistItem[] = [
     {
-        title: "Account & Prospect Intelligence -",
+        title: "Account & Prospect Intelligence –",
         description: "Research companies and identify relevant decision-makers.",
     },
     {
-        title: "AI-Powered Personalization -",
+        title: "AI-Powered Personalization –",
         description: "Create contextual messaging tailored to each prospect.",
     },
     {
-        title: "Automated Engagement -",
+        title: "Automated Engagement –",
         description: "Build multi-step outreach sequences with follow-ups and conditions.",
     },
 ];
@@ -194,7 +194,7 @@ export default function Section35Template(props: Section35TemplateProps) {
                                             <div className="text-xs sm:text-sm leading-relaxed">
                                                 <span className="font-bold text-[#0f172a] mr-1.5">
                                                     {item.title}
-                                                </span>
+                                                </span>{" "}
                                                 <span className="text-[#0f172a]">
                                                     {item.description}
                                                 </span>

@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 const documents = [
     {
         "question": "What is NetworkUp.io and how does it help grow my LinkedIn network?",
-        "answer": "NetworkUp.io is an AI-powered LinkedIn growth platform that helps sales teams, recruiters, founders, and agencies automate outreach while maintaining personalized conversations. It helps you discover the right prospects, create smart campaigns, manage conversations, and convert connections into meaningful business oppurtunities. "
+        "answer": "NetworkUp.io is an AI-powered LinkedIn growth platform that helps sales teams, recruiters, founders, and agencies automate outreach while maintaining personalized conversations. It helps you discover the right prospects, create smart campaigns, manage conversations, and convert connections into meaningful business opportunities. "
     },
     {
         "question": "How does AI improve my LinkedIn outreach campaigns?",
@@ -39,7 +39,7 @@ const documents = [
     },
     {
         "question": "What happens when an account reaches its activity limit?",
-        "answer": "Automation can pause for that account, preventing additional campiagn and automation settings. You remain in control of what is enabled."
+        "answer": "Automation can pause for that account, preventing additional campaign actions. You remain in control of which campaigns and automation settings are enabled."
     },
     {
         "question": "Does NetworkUp perform actions on my LinkedIn account without my control?",
@@ -47,7 +47,7 @@ const documents = [
     },
     {
         "question": "Can NetworkUp guarantee that my LinkedIn account will never be restricted?",
-        "answer": "No platform should guarantee that. LinkedIn controls its own policies and enforcement. NetworkUp is designed to encourage responsible, controlled automation and reduce unnecessary risk."
+        "answer": "No platform should make such a guarantee. LinkedIn controls its own policies and enforcement. NetworkUp is designed to encourage responsible, controlled automation and reduce unnecessary risk."
     },
     {
         "question": "Does NetworkUp use proxy or location management?",

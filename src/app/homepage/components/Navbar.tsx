@@ -44,7 +44,7 @@ export default function Navbar() {
             <div className="max-w-8xl mx-auto w-full flex h-20 items-center justify-between px-6 lg:px-8">
 
                 {/* Left side: Logo and Desktop Navigation */}
-                <div className="flex items-center gap-6 lg:gap-12">
+                <div className="flex items-center gap-6 lg:gap-10">
                     <Link href="/" title="NetworkUp.io - Home" className="flex items-center gap-2 lg:gap-3 flex-shrink-0">
                         <Image
                             src="/brand/Logo.svg"
@@ -60,7 +60,7 @@ export default function Navbar() {
                     </Link>
 
                     <nav className="hidden lg:flex">
-                        <ul className="flex items-center gap-4 lg:gap-8 text-sm lg:text-md font-medium text-gray-600">
+                        <ul className="flex items-center gap-4 lg:gap-6 xl:gap-8 text-sm lg:text-md font-medium text-gray-600">
                             {navItems.map((item, index) => {
                                 const isActive = pathname === item.path;
                                 return (
@@ -68,7 +68,7 @@ export default function Navbar() {
                                         <Link
                                             href={item.path}
                                             title={item.label}
-                                            className={`text-[10px] lg:text-[15px] font-bold transition-all duration-200 pb-0.5 ${isActive
+                                            className={`whitespace-nowrap text-[10px] lg:text-[15px] font-bold transition-all duration-200 pb-0.5 ${isActive
                                                 ? "text-[#356221] border-b-2 border-black/60" : "text-gray-600 hover:text-[#356221] border-b-2 border-transparent"
                                                 }`}
                                         >
@@ -82,7 +82,7 @@ export default function Navbar() {
                 </div>
 
                 {/* Right side: Action Buttons & Mobile Menu Trigger */}
-                <div className="flex items-center gap-2 sm:gap-4">
+                <div className="flex items-center gap-3 sm:gap-4">
                     <Link
                         href="https://app.networkup.io/#/login"
                         title="Login to NetworkUp"

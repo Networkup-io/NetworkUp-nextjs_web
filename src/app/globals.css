@@ -20,8 +20,21 @@ body {
   color-scheme: light;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-neue-montreal), var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   text-rendering: optimizeSpeed;
+}
+
+/* Normalize asymmetric font ascender/descender padding on interactive controls & icon+text pairs */
+@supports (text-box-trim: trim-both) {
+  @layer base {
+    button,
+    [role="button"],
+    a.inline-flex,
+    a.flex {
+      text-box-trim: trim-both;
+      text-box-edge: cap alphabetic;
+    }
+  }
 }
 
 /* Optimize rendering performance and prevent layout thrashing */

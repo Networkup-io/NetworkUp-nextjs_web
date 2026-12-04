@@ -29,7 +29,7 @@ export default function Section2() {
                     </p>
 
                     {/* Action Buttons */}
-                    <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 w-full sm:w-auto">
+                    <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
                         <Link
                             href="https://app.networkup.io/#/login"
                             className="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-gradient-to-b from-[#C8FFA0] to-[#7CEB2A] hover:bg-[#8edb1e] text-gray-950 font-bold text-base shadow-sm transition-all transform hover:-translate-y-0.5 text-center"
@@ -41,7 +41,7 @@ export default function Section2() {
                             className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-gray-50 text-gray-800 font-semibold text-base border border-gray-300 shadow-sm transition-all transform hover:-translate-y-0.5 text-center"
                         >
                             <span>See How It Works</span>
-                            <ArrowRight className="w-4 h-4 stroke-[2.2]" />
+                            <ArrowRight className="w-4 h-4 stroke-[2.2] shrink-0" />
                         </Link>
                     </div>
                 </div>

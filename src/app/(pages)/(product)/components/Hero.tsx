@@ -34,7 +34,7 @@ export default function Hero() {
                         href="https://app.networkup.io/#/login"
                         title="Get Started Free with NetworkUp LinkedIn Outreach Automation"
                         aria-label="Get Started Free with NetworkUp LinkedIn Outreach Automation"
-                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-transparent bg-gradient-to-b from-[#caff95] to-[#71e300] px-8 py-4 text-sm font-semibold leading-none text-[#041c11] shadow-md transition hover:bg-lime-500"
+                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-transparent bg-gradient-to-b from-[#caff95] to-[#71e300] px-8 py-4 text-sm font-semibold leading-normal text-[#041c11] shadow-md transition hover:bg-lime-500"
                     >
                         Get Started Free
                         <ArrowRight size={18} strokeWidth={3} />
@@ -44,7 +44,7 @@ export default function Hero() {
                         href="https://app.networkup.io/#/login"
                         title="Watch NetworkUp Platform Demo"
                         aria-label="Watch NetworkUp Platform Demo"
-                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#c9d2c4] bg-white px-8 py-4 text-sm font-bold leading-none text-[#1d1b20] transition hover:bg-gray-100"
+                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#c9d2c4] bg-white px-8 py-4 text-sm font-bold leading-normal text-[#1d1b20] transition hover:bg-gray-100"
                     >
                         <PlayCircle size={18} strokeWidth={3} />
                         Watch Demo

@@ -23,9 +23,9 @@ export default function Section1() {
                         <hr className="border-2 border-[#a3ff12]/30 w-full" />
                         <h4 className="text-[#254300] w-full text-left text-lg md:text-xl leading-wide">At NetworkUp.io, we're on a mission to make LinkedIn outreach smarter, safer, and more effective. Built by the team behind WhiterApps, we combine deep product expertise with a passion for helping businesses grow through meaningful connections.</h4>
                     </div>
-                    <div className="flex flex-row gap-x-5 my-8">
-                        <Link href="https://app.networkup.io/#/login" title="Start Free Trial with NetworkUp" className="bg-gradient-to-b from-[#bcff8b] to-[#7ceb24] text-black font-bold hover:border-2 border-[#71EB34] px-6 py-3 rounded-xl transition-all duration-50">Start Free Trial </Link>
-                        <Link href="https://calendly.com/networkup-io/30min" target="_blank" rel="noopener noreferrer" className="bg-transparent text-black font-bold hover:border-2 hover:text-[#71EB34] border-[#71EB34] px-6 py-3 rounded-xl transition-all duration-30">Book a Demo</Link>
+                    <div className="flex flex-col sm:flex-row gap-4 my-8">
+                        <Link href="https://app.networkup.io/#/login" title="Start Free Trial with NetworkUp" className="inline-flex items-center justify-center bg-gradient-to-b from-[#bcff8b] to-[#7ceb24] text-black font-bold border-2 border-transparent hover:border-[#71EB34] px-6 py-3 rounded-xl transition-all duration-150">Start Free Trial</Link>
+                        <Link href="https://calendly.com/networkup-io/30min" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center bg-transparent text-black font-bold border-2 border-transparent hover:border-[#71EB34] hover:text-[#71EB34] px-6 py-3 rounded-xl transition-all duration-150">Book a Demo</Link>
                     </div>
                 </div>
             </div>

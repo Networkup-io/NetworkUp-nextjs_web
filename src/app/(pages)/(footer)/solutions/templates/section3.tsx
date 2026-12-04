@@ -140,9 +140,11 @@ export default function Section3Template(props: Section3TemplateProps) {
 
                                     <p className="text-xs sm:text-[13px] text-[#000400] leading-[1.5]">
                                         {card.advantageTitle && (
-                                            <strong className="font-bold mr-1">
-                                                {card.advantageTitle}
-                                            </strong>
+                                            <>
+                                                <strong className="font-bold mr-1">
+                                                    {card.advantageTitle}
+                                                </strong>{" "}
+                                            </>
                                         )}
                                         <span className="font-bold text-[#43483e]">
                                             {card.advantageDescription}

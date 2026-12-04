@@ -38,10 +38,7 @@ export default function Section5() {
                     {/* Description */}
                     <div>
                         <p className="text-md sm:text-lg text-[#4b5563] leading-relaxed">
-                            Store, organize and manage all your leads with powerful filters, tags, notes.
-                        </p>
-                        <p className="text-md sm:text-lg text-[#4b5563] leading-relaxed">
-                            and stages. Keep your pipeline clean, updated and actionable.
+                            Store, organize, and manage all your leads with powerful filters, tags, notes, and stages. Keep your pipeline clean, updated and actionable.
                         </p>
                     </div>
 

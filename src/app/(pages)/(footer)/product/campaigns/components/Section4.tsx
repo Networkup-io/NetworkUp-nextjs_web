@@ -46,7 +46,7 @@ export default function Section4() {
 
                         {/* Description */}
                         <p className="mt-10 text-sm sm:text-base md:text-lg text-[#414A34] font-normal leading-relaxed max-w-[400px]">
-                            Keep your campaigns healthy. Keep you outreach effective.
+                            Keep your campaigns healthy. Keep your outreach effective.
                         </p>
 
                         {/* 4 Feature Items */}

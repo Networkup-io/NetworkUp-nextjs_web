@@ -144,7 +144,7 @@ export default function Price() {
                 </div>
 
                 {/* Cards Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center max-w-7xl mx-auto">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto">
                     {plans.map((plan, index) => (
                         <motion.div
                             key={index}
@@ -153,7 +153,7 @@ export default function Price() {
                             viewport={{ once: true }}
                             transition={{ duration: 0.6, delay: index * 0.15 }}
                             whileHover={{ y: -8 }}
-                            className={`relative h-fit flex flex-col justify-between p-8 sm:p-10 rounded-[2.25rem] bg-[#fafff6] transition-all duration-300 hover:border-[#71EB34] ${plan.popular ? "border-2 border-[#6ba00f] shadow-[0_0_50px_10px_rgba(118,225,27,0.2)] hover:border-[#71EB34]" : "border-2 border-[#b4b4b4]/70 shadow-[0_4px_25px_-5px_rgba(0,0,0,0.01)] hover:shadow-[0_15px_30px_rgba(0,0,0,0.04)] hover:border-[#71EB34]"
+                            className={`relative h-full flex flex-col justify-between p-8 sm:p-10 rounded-[2.25rem] bg-[#fafff6] transition-all duration-300 hover:border-[#71EB34] ${plan.popular ? "border-2 border-[#6ba00f] shadow-[0_0_50px_10px_rgba(118,225,27,0.2)] hover:border-[#71EB34]" : "border-2 border-[#b4b4b4]/70 shadow-[0_4px_25px_-5px_rgba(0,0,0,0.01)] hover:shadow-[0_15px_30px_rgba(0,0,0,0.04)] hover:border-[#71EB34]"
                                 }`}
                         >
                             {/* Popular Badge */}
@@ -188,7 +188,7 @@ export default function Price() {
 
 
                                 {/* Features List */}
-                                <ul className="space-y-4 mb-5">
+                                <ul className="space-y-4 mb-8">
                                     {plan.features.map((feature, fIndex) => (
                                         <li
                                             key={fIndex}
@@ -202,9 +202,9 @@ export default function Price() {
                                                 {feature.subFeatures.map((subFeature, sfIndex) => (
                                                     <li
                                                         key={sfIndex}
-                                                        className={`flex items-center gap-2 text-sm ${plan.popular ? "font-[450]" : "font-medium"} tracking-wide`}
+                                                        className={`flex items-center gap-2.5 text-sm ${plan.popular ? "font-[450]" : "font-medium"} tracking-wide`}
                                                     >
-                                                        <span><Check stroke="black" size={12} /></span>
+                                                        <span className="shrink-0"><Check stroke="black" size={12} /></span>
                                                         <span className="text-md text-[#161d1f] tracking-wide">{subFeature.text}</span>
                                                     </li>
                                                 ))}

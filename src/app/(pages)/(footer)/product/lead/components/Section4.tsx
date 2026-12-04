@@ -31,7 +31,7 @@ export default function Section4() {
                     </h2>
 
                     <p className="text-md sm:text-lg text-left text-[#4b5563]">
-                        Extract targeted leads from LinkedIn, Sales Navigator, company pages, groups, events and more. Advanced filters help you find the right prospects in seconds.
+                        Extract targeted leads from LinkedIn, Sales Navigator, company pages, groups, events, and more. Advanced filters help you find the right prospects in seconds.
                     </p>
 
                     <div className="flex flex-col items-start gap-y-1 mt-2">

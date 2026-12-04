@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 const gettingStartedItems: DocItem[] = [
     {
         question: "What is NetworkUp.io and how does it help grow my LinkedIn network?",
-        answer: "NetworkUp.io is an AI-powered LinkedIn growth platform that helps sales teams, recruiters, founders, and agencies automate outreach while maintaining personalized conversations. It helps you discover the right prospects, create smart campaigns, manage conversations, and convert connections into meaningful business oppurtunities."
+        answer: "NetworkUp.io is an AI-powered LinkedIn growth platform that helps sales teams, recruiters, founders, and agencies automate outreach while maintaining personalized conversations. It helps you discover the right prospects, create smart campaigns, manage conversations, and convert connections into meaningful business opportunities."
     },
     {
         question: "How do I create a NetworkUp account?",

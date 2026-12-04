@@ -184,7 +184,7 @@ export default function Section1Template(props: Section1TemplateProps) {
                         </p>
 
                         {/* CTA Buttons */}
-                        <div className="flex flex-wrap items-center gap-3.5 sm:gap-4 mt-6 sm:mt-8 w-full sm:w-auto">
+                        <div className="flex flex-wrap items-center gap-4 mt-6 sm:mt-8 w-full sm:w-auto">
                             {primaryCtaText && (
                                 <Link
                                     href={primaryCtaHref || "https://app.networkup.io/#/login"}

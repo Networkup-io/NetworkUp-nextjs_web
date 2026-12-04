@@ -112,7 +112,7 @@ export default function Documentation({
                                         transition={{ duration: 0.25, ease: "easeInOut" }}
                                         className="overflow-hidden"
                                     >
-                                        <div className="px-5 sm:px-6 pb-6 pt-0">
+                                        <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-3 border-t border-gray-100">
                                             <p
                                                 className="text-xs sm:text-sm md:text-base text-[#4b5563] font-normal leading-relaxed pl-10 sm:pl-12"
                                                 dangerouslySetInnerHTML={{ __html: doc.answer }}

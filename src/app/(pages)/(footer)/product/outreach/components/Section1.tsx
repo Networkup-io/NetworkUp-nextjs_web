@@ -18,7 +18,7 @@ export default function Section1() {
                     NetworkUp helps you create personalized connection requests, dynamic follow-ups, and automate repetitive tasks. Manage every interaction from one unified workspace while keeping your pipeline full.
                 </p>
 
-                <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 w-full sm:w-auto">
+                <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
                     <Link
                         href="https://app.networkup.io/#/login"
                         title="Start Free Trial with NetworkUp LinkedIn Outreach"

@@ -127,14 +127,14 @@ export default function Documentation({
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5, delayChildren: 0.3 }}
-                        className="mt-10 w-full w-2xl md:w-3xl lg:w-4xl xl:w-5xl 2xl:w-7xl space-y-4 flex flex-col items-center justify-center "
+                        className="mt-10 w-full space-y-4 flex flex-col items-center justify-center"
                     >
                         {items.map((doc, index) => {
                             const isOpen = openIndex === index;
                             return (
                                 <div
                                     key={index}
-                                    className={`w-full bg-white flex flex-col items-start justify-start border-1 hover:scale-101 transition-colors duration-300 ${isOpen ? 'border-[#a3e635]/40' : 'border-none'} rounded-3xl p-4 sm:p-5`}
+                                    className={`w-full bg-white flex flex-col items-start justify-start border hover:scale-101 transition-colors duration-300 ${isOpen ? 'border-[#a3e635]/40' : 'border-transparent'} rounded-3xl p-5 sm:p-6`}
                                 >
                                     {/* Made entire row clickable for better mobile UX */}
                                     <div
@@ -150,7 +150,7 @@ export default function Documentation({
                                             >
                                                 {isOpen ? '−' : '＋'}
                                             </button>
-                                            <h3 className="text-base sm:text-xl font-bold text-black text-left pr-4 ">
+                                            <h3 className="text-base sm:text-xl font-bold text-black text-left pr-4">
                                                 {doc.question}
                                             </h3>
                                         </div>
@@ -160,19 +160,19 @@ export default function Documentation({
                                             className={`text-sm ${isOpen ? 'text-[#a3e635]' : 'text-[#9ca3af]'} transform transition-colors duration-200 group-hover:text-[#004900]/60 flex items-center justify-center shrink-0 w-8 h-8`}
                                             aria-expanded={isOpen}
                                         >
-                                            <ChevronDown size={25} className={`${isOpen ? 'text-[#a3e635]' : 'text-gray-700/50'}`} />
+                                            <ChevronDown size={25} className={`${isOpen ? 'text-[#a3e635] rotate-180' : 'text-gray-700/50'} transition-transform duration-200`} />
                                         </button>
                                     </div>
 
                                     {/* Content Area - Kept in the DOM for Generative Engine search crawlers (GEO), hidden via CSS height transitions */}
                                     <div
                                         className={`w-full overflow-hidden transition-all duration-300 ease-in-out ${isOpen
-                                            ? "max-h-[1000px] opacity-100 mt-3 pt-3"
+                                            ? "max-h-[1000px] opacity-100 mt-4 pt-4 border-t border-gray-100"
                                             : "max-h-0 opacity-0 pointer-events-none"
                                             }`}
                                     >
                                         <p
-                                            className="pl-10 w-full text-left text-md md:text-lg text-[#363636] leading-relaxed tracking-[0.04rem]"
+                                            className="pl-11 w-full text-left text-md md:text-lg text-[#363636] leading-relaxed tracking-[0.04rem]"
                                             dangerouslySetInnerHTML={{ __html: doc.answer }}
                                         />
                                     </div>

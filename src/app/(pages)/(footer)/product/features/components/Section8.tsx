@@ -9,7 +9,7 @@ const features = [
     "Follow-up Ideas: Get smart follow-ups and icebreakers.",
     "InMail Assistant: Write better InMails that stand out.",
     "Improve & Optimize: Enhanced tone, clarity and impact.",
-    "Save Templates: Save your best messages and reuse anytime."
+    "Save Templates: Save your best messages and reuse them anytime."
 ];
 
 export default function Section8() {
@@ -49,7 +49,7 @@ export default function Section8() {
                     </h2>
 
                     <p className="text-base sm:text-lg text-left text-[#4b5563] leading-relaxed">
-                        AI-powered content assistant helps you create personalized, relevant and high-converting messages in seconds.
+                        The AI-powered content assistant helps you create personalized, relevant and high-converting messages in seconds.
                     </p>
 
                     <div className="flex flex-col items-start gap-y-1 mt-2 w-full">

@@ -98,30 +98,30 @@ export default function Contact() {
                         <div className="border-t border-[#becbb0]/40 my-8 pt-8">
                             {/* Stats */}
                             <div className="grid grid-cols-3 gap-4 text-center">
-                                <div className="flex flex-col items-center">
-                                    <Clock size={18} stroke="#316b00" className="my-2.5 shrink-0" />
-                                    <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight">
+                                <div className="flex flex-col items-center gap-1.5">
+                                    <Clock size={18} stroke="#316b00" className="shrink-0 mb-1" />
+                                    <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight leading-tight">
                                         &lt; 2 Hours
                                     </span>
-                                    <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide mt-1">
+                                    <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide">
                                         Response Time
                                     </span>
                                 </div>
-                                <div className="flex flex-col items-center">
-                                    <ShieldCheck size={18} stroke="#316b00" className="my-2.5 shrink-0" />
-                                    <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight">
+                                <div className="flex flex-col items-center gap-1.5">
+                                    <ShieldCheck size={18} stroke="#316b00" className="shrink-0 mb-1" />
+                                    <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight leading-tight">
                                         98%
-                                    </span>
-                                    <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide mt-1">
+                                    </span>{" "}
+                                    <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide">
                                         Client Success
                                     </span>
                                 </div>
-                                <div className="flex flex-col items-center">
-                                    <LucideUsers2 size={18} stroke="#316b00" className="my-2.5 shrink-0" />
-                                    <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight">
+                                <div className="flex flex-col items-center gap-1.5">
+                                    <LucideUsers2 size={18} stroke="#316b00" className="shrink-0 mb-1" />
+                                    <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight leading-tight">
                                         1,500+
-                                    </span>
-                                    <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide mt-1">
+                                    </span>{" "}
+                                    <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide">
                                         Active Teams
                                     </span>
                                 </div>
@@ -164,7 +164,7 @@ export default function Contact() {
                             <div className="flex flex-col items-start leading-tight">
                                 <span className="font-bold text-[11px] sm:text-[13px] tracking-tight text-white">
                                     Our experts are online.
-                                </span>
+                                </span>{" "}
                                 <span className="text-zinc-400 text-[9px] sm:text-[10px] font-medium tracking-wide mt-0.5">
                                     Join 200+ companies who switched this month.
                                 </span>
@@ -181,7 +181,7 @@ export default function Contact() {
 
                         <div className="p-6 sm:p-10 flex flex-col flex-grow justify-between -mt-12">
 
-                            <div className="space-y-4">
+                            <div className="flex flex-col gap-3.5">
                                 <Link
                                     href="https://calendly.com/networkup-io/30min"
                                     target="_blank"
@@ -189,7 +189,7 @@ export default function Contact() {
                                     className="flex items-center justify-center gap-2 bg-gradient-to-b from-[#b2ff7a] to-[#7ceb2a] text-[#0b2f16] font-extrabold text-sm py-4 px-6 rounded-2xl hover:scale-[1.01] transition-all"
                                 >
                                     <span>Set up a demo online</span>
-                                    <ArrowRight size={16} />
+                                    <ArrowRight size={16} className="shrink-0" />
                                 </Link>
 
                                 <Link href="/company/contact-us" className="flex items-center justify-center border border-white/20 hover:border-white/40 hover:bg-white/5 font-extrabold text-sm py-4 px-6 rounded-2xl transition-colors">
@@ -197,17 +197,17 @@ export default function Contact() {
                                 </Link>
                             </div>
 
-                            <ul className="space-y-3.5 pt-6 mt-8">
+                            <ul className="space-y-3.5 pt-6 mt-6 border-t border-white/10">
                                 <li className="flex items-center gap-2.5 text-xs sm:text-sm font-normal tracking-wide text-[#b4cdae] text-left">
-                                    <CheckCircle2 size={20} className="stroke-[#71EB34]" />
-                                    <span>GDPR & SOC 2 Type II Complaint</span>
+                                    <CheckCircle2 size={20} className="stroke-[#71EB34] shrink-0" />
+                                    <span>GDPR & SOC 2 Type II Compliant</span>
                                 </li>
                                 <li className="flex items-center gap-2.5 text-xs sm:text-sm font-normal tracking-wide text-[#b4cdae] text-left">
-                                    <CheckCircle2 size={20} className="stroke-[#71EB34]" />
+                                    <CheckCircle2 size={20} className="stroke-[#71EB34] shrink-0" />
                                     <span>Dedicated Account Manager</span>
                                 </li>
                                 <li className="flex items-center gap-2.5 text-xs sm:text-sm font-normal tracking-wide text-[#b4cdae] text-left">
-                                    <CheckCircle2 size={20} className="stroke-[#71EB34]" />
+                                    <CheckCircle2 size={20} className="stroke-[#71EB34] shrink-0" />
                                     <span>Custom CRM Integrations</span>
                                 </li>
                             </ul>

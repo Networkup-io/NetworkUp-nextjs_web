@@ -170,11 +170,11 @@ export default function Section3() {
                             {/* Bottom Connection Metadata */}
                             <div className="flex flex-col gap-1 w-full text-left pt-2 border-t border-[#e0e3e5]">
                                 <div className="flex items-center justify-between text-[11px] text-[#414a34] font-medium">
-                                    <span>Connected:</span>
+                                    <span>Connected:</span>{" "}
                                     <span className="text-[#191c1e] font-semibold">Oct 12</span>
                                 </div>
                                 <div className="flex items-center justify-between text-[11px] text-[#414a34] font-medium">
-                                    <span>Last Reply:</span>
+                                    <span>Last Reply:</span>{" "}
                                     <span className="text-[#191c1e] font-semibold">None</span>
                                 </div>
                             </div>

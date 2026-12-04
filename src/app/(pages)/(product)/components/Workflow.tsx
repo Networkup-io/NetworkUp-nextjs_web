@@ -14,7 +14,7 @@ export default function Workflow() {
         {
             number: 2,
             title: "Launch Multi-Step Sequences",
-            description: "Connect, follow-up, and nurture leads with hyper-personalized messaging."
+            description: "Connect, follow up, and nurture leads with hyper-personalized messaging."
         },
         {
             number: 3,
