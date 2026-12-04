@@ -55,10 +55,12 @@ export default function OverviewPage() {
             <Section3 />
             <Section4 />
             <Section5 />
-            <section className="w-full max-w-9xl bg-[#fafcf7] mx-auto mb-5 text-center">
-                <p className="text-lg tracking-wide text-[#183000]">NetworkUp.io is <span className="text-[#7fd000]">our flagship product,</span> built with the experience, technology, and values</p>
-                <p className="text-lg tracking-wide text-[#183000]">we've gained while building products that customers love.</p>
+            <section className="w-full max-w-4xl bg-[#fafcf7] mx-auto mb-5 px-4 sm:px-6 lg:px-8 py-6 text-center">
+                <p className="text-base sm:text-lg md:text-xl leading-relaxed tracking-wide text-[#183000]">
+                    NetworkUp.io is <span className="text-[#7fd000] font-medium">our flagship product,</span> built with the experience, technology, and values we've gained while building products that customers love.
+                </p>
             </section>
+
         </>
     )
 }

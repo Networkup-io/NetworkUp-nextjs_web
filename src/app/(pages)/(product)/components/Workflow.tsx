@@ -14,7 +14,7 @@ export default function Workflow() {
         {
             number: 2,
             title: "Launch Multi-Step Sequences",
-            description: "Connect, follow-up, and nurture with hyper-personalized messaging."
+            description: "Connect, follow-up, and nurture leads with hyper-personalized messaging."
         },
         {
             number: 3,
@@ -103,8 +103,8 @@ export default function Workflow() {
                                     height={800}
                                     className="w-full h-auto rounded-xl object-top object-cover"
                                     priority
-                  sizes="(max-width: 768px) 100vw, 1200px"
-                />
+                                    sizes="(max-width: 768px) 100vw, 1200px"
+                                />
                             </div>
                         </motion.div>
 

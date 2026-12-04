@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import BillingToggle from "@/app/homepage/components/BillingToggle";
 
 const plans = [
     {
@@ -140,25 +141,12 @@ export default function Pricing() {
 
                     <div className="flex flex-row items-center mt-10 gap-3 mb-10">
                         <span className="text-[#68c617] font-bold text-sm sm:text-base leading-relaxed">Monthly</span>
-                        <span>
-                            <label htmlFor="myToggle-sub" className="relative inline-block w-[50px] h-[26px] cursor-pointer">
-                                <span className="sr-only">Toggle between monthly and yearly billing</span>
-                                <input
-                                    type="checkbox"
-                                    id="myToggle-sub"
-                                    role="switch"
-                                    aria-label="Toggle between monthly and yearly billing"
-                                    className="sr-only peer"
-                                    onClick={switchBilling}
-                                />
-                                <span className="absolute inset-0 bg-[#c7f701]/60 rounded-[34px] transition-all duration-300 
-                                    peer-checked:bg-[#76e11b]
-                                    peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-[#0056b3] peer-focus-visible:outline-offset-2
-                                    before:absolute before:content-[''] before:h-5 before:w-5 before:left-[3px] before:bottom-[3px] before:bg-white before:rounded-full before:transition-all before:duration-300
-                                    peer-checked:before:translate-x-[24px]"
-                                />
-                            </label>
-                        </span>
+                        <BillingToggle
+                            id="myToggle-sub"
+                            isYearly={billingType === "yearly"}
+                            onToggle={switchBilling}
+                            variant="dark"
+                        />
                         <span className="text-[#68c617]/50 text-sm sm:text-base font-bold leading-relaxed">Yearly</span>
                         <span className="text-[#68c617]/80 text-sm md:text-md font-bold leading-relaxed">(20% OFF)</span>
                     </div>

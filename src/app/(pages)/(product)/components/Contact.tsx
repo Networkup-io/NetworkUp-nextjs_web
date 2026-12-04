@@ -200,7 +200,7 @@ export default function Contact() {
                             <ul className="space-y-3.5 pt-6 mt-8">
                                 <li className="flex items-center gap-2.5 text-xs sm:text-sm font-normal tracking-wide text-[#b4cdae] text-left">
                                     <CheckCircle2 size={20} className="stroke-[#71EB34]" />
-                                    <span>GDPR & SOC2 Type II Complaint</span>
+                                    <span>GDPR & SOC 2 Type II Complaint</span>
                                 </li>
                                 <li className="flex items-center gap-2.5 text-xs sm:text-sm font-normal tracking-wide text-[#b4cdae] text-left">
                                     <CheckCircle2 size={20} className="stroke-[#71EB34]" />

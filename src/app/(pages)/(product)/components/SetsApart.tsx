@@ -37,7 +37,7 @@ export default function SetsApart() {
                 <div className="flex flex-col items-center text-center -mt-10 mb-20">
                     {/* Tiny Pill Badge */}
                     <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#d0eac9] text-[#364333] text-xs font-bold border border-[#dce6d5] uppercase tracking-wider mb-6">
-                        <span>Why Network.Up.io</span>
+                        <span>Why NetworkUp.io</span>
                     </div>
 
                     <h2 className="text-4xl font-bold sm:text-5xl md:text-6xl text-[#191c1e] tracking-tight leading-normal mb-6">
@@ -69,7 +69,7 @@ export default function SetsApart() {
                                     viewport={{ once: true }}
                                     transition={{ duration: 0.6, delay: index * 0.1 }}
                                     whileHover={{ y: -4 }}
-                                    className="flex flex-col sm:flex-row min-h-[270px] gap-5 items-start p-8 md:p-10 bg-white rounded-[2.25rem] border border-[#e8ecef] shadow-[0_4px_25px_-5px_rgba(0,0,0,0.02)] transition-shadow duration-300 hover:shadow-[0_15px_35px_-8px_rgba(53,98,33,0.07)] group">
+                                    className="flex flex-col sm:flex-row min-h-[270px] gap-5 items-start p-8 md:p-10 bg-[linear-gradient(135deg,#ffffff_0%,#ffffff_38%,#f4fce9_70%,#e8fad2_100%)] rounded-[2.25rem] border border-[#e4f0d8] shadow-[0_8px_30px_-6px_rgba(53,98,33,0.06)] transition-shadow duration-300 hover:shadow-[0_15px_35px_-8px_rgba(53,98,33,0.1)] group">
 
                                     {/* Lime green background Icon Block */}
                                     <div className={`flex my-10 h-15 w-15 shrink-0 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105 overflow-hidden ${isStringIcon ? "" : "bg-gradient-to-b from-[#bcff8b] to-[#7ceb2a] text-white shadow-[0_4px_12px_rgba(118,225,27,0.25)]"}`}>

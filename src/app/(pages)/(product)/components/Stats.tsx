@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const stats = [
     { value: "25K+", label: "Active Users" },
-    { value: "3M", label: "Connections Made" },
+    { value: "3M+", label: "Connections Made" },
     { value: "89%", label: "Avg. Accept Rate" },
     { value: "12M+", label: "Replies Generated" }
 ];
