@@ -170,19 +170,28 @@ export default function Home({ onClose, onNavigateToChat }: HomeProps) {
                 </div>
                 <div className="flex flex-row items-center gap-x-2">
                     <div className="flex flex-row -space-x-1.5 mr-2">
-                        <img
-                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80"
+                        <Image
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80"
                             alt="Representative Headshot 1"
+                            width={20}
+                            height={20}
+                            sizes="20px"
                             className="w-5 h-5 object-cover rounded-full border border-white/10"
                         />
-                        <img
-                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80"
+                        <Image
+                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
                             alt="Representative Headshot 2"
+                            width={20}
+                            height={20}
+                            sizes="20px"
                             className="w-5 h-5 object-cover rounded-full border border-white/10"
                         />
-                        <img
-                            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&fit=crop&q=80"
+                        <Image
+                            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80"
                             alt="Representative Headshot 3"
+                            width={20}
+                            height={20}
+                            sizes="20px"
                             className="w-5 h-5 object-cover rounded-full border border-white/10"
                         />
                     </div>
@@ -227,25 +236,31 @@ export default function Home({ onClose, onNavigateToChat }: HomeProps) {
                                     <h4 className="text-[#6b7280] text-[9px] w-[140px] leading-tight">AI Agent and our team are here to help</h4>
                                 </div>
                                 <div className="flex flex-row -space-x-1.5">
-                                    <div className="w-6 h-6 rounded-full border-2 border-white overflow-hidden shrink-0">
-                                        <img
-                                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80"
+                                    <div className="relative w-6 h-6 rounded-full border-2 border-white overflow-hidden shrink-0">
+                                        <Image
+                                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80"
                                             alt="User 1"
-                                            className="w-full h-full object-cover"
+                                            fill
+                                            sizes="24px"
+                                            className="object-cover"
                                         />
                                     </div>
-                                    <div className="w-6 h-6 rounded-full border-2 border-white overflow-hidden shrink-0">
-                                        <img
-                                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80"
+                                    <div className="relative w-6 h-6 rounded-full border-2 border-white overflow-hidden shrink-0">
+                                        <Image
+                                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
                                             alt="User 2"
-                                            className="w-full h-full object-cover"
+                                            fill
+                                            sizes="24px"
+                                            className="object-cover"
                                         />
                                     </div>
-                                    <div className="w-6 h-6 rounded-full border-2 border-white overflow-hidden shrink-0">
-                                        <img
-                                            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&fit=crop&q=80"
+                                    <div className="relative w-6 h-6 rounded-full border-2 border-white overflow-hidden shrink-0">
+                                        <Image
+                                            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80"
                                             alt="User 3"
-                                            className="w-full h-full object-cover"
+                                            fill
+                                            sizes="24px"
+                                            className="object-cover"
                                         />
                                     </div>
                                     <div className="w-6 h-6 rounded-full bg-[#a3ff12] text-[7px] font-extrabold flex items-center justify-center border-2 border-white text-black shrink-0">

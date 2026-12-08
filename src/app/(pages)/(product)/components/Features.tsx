@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 import { cardVariants, containerVariants } from '@/app/homepage/assets/icons'
@@ -90,9 +91,12 @@ export default function Features() {
                                 <div className="flex items-center justify-start mb-6">
                                     <div className="transition-transform duration-300 group-hover:scale-110 h-[30px] flex items-center">
                                         {isStringIcon ? (
-                                            <img
+                                            <Image
                                                 src={iconVal as string}
                                                 alt={feature.title}
+                                                width={45}
+                                                height={45}
+                                                sizes="45px"
                                                 className="w-[45px] h-[45px] object-contain"
                                             />
                                         ) : (

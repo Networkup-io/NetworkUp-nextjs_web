@@ -125,11 +125,13 @@ export default function Section2() {
                                     Target Audience
                                 </span>
                                 <div className="w-full bg-[#F2F4F6] border border-[#E0E3E5] rounded-2xl p-3.5 sm:p-4 flex items-center gap-3 shadow-2xs">
-                                    <div className="w-10 h-10 rounded-full overflow-hidden shrink-0 border border-[#E0E3E5] shadow-xs">
-                                        <img
-                                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&fit=crop&q=80"
+                                    <div className="relative w-10 h-10 rounded-full overflow-hidden shrink-0 border border-[#E0E3E5] shadow-xs">
+                                        <Image
+                                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&auto=format&fit=crop&q=80"
                                             alt="VP of Sales"
-                                            className="w-full h-full object-cover"
+                                            fill
+                                            sizes="40px"
+                                            className="object-cover"
                                         />
                                     </div>
                                     <div className="flex flex-col text-left">

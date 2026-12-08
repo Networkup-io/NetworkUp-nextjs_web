@@ -2,6 +2,7 @@
 
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { Rocket, Send, ChevronDown, CircleCheck, Paperclip } from "lucide-react";
 
 export default function Section3() {
@@ -103,11 +104,13 @@ export default function Section3() {
 
                             {/* Message 2: User Message */}
                             <div className="flex items-start gap-2.5 max-w-[85%] self-end flex-row-reverse mt-2">
-                                <div className="w-8 h-8 rounded-full overflow-hidden shrink-0 border border-gray-150">
-                                    <img
-                                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&fit=crop&q=80"
+                                <div className="relative w-8 h-8 rounded-full overflow-hidden shrink-0 border border-gray-150">
+                                    <Image
+                                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
                                         alt="User"
-                                        className="w-full h-full object-cover"
+                                        fill
+                                        sizes="32px"
+                                        className="object-cover"
                                     />
                                 </div>
                                 <div className="bg-[#276c00] text-white text-xs sm:text-sm p-3.5 rounded-2xl rounded-tr-none text-left leading-relaxed shadow-sm">

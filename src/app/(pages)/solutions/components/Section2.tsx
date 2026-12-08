@@ -1,5 +1,6 @@
 "use client"
 import React from "react"
+import Image from "next/image"
 import { motion } from "framer-motion"
 import { Check, Mail, CornerUpLeft, UserCheck, UsersIcon } from "lucide-react"
 import SplitFeatureSection from "./SplitFeatureSection"
@@ -37,11 +38,13 @@ export default function Section2() {
             >
                 {/* Left Profile Info */}
                 <div className="flex items-center gap-3.5 flex-1">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden shrink-0 border border-slate-100 shadow-sm">
-                        <img
-                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&fit=crop&q=80"
+                    <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden shrink-0 border border-slate-100 shadow-sm">
+                        <Image
+                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&auto=format&fit=crop&q=80"
                             alt="Sarah Johnson"
-                            className="w-full h-full object-cover"
+                            fill
+                            sizes="(max-width: 640px) 48px, 56px"
+                            className="object-cover"
                         />
                     </div>
                     <div className="flex flex-col min-w-0 leading-tight">
@@ -77,11 +80,13 @@ export default function Section2() {
             >
                 {/* Left Profile Info */}
                 <div className="flex items-center gap-3.5 flex-1">
-                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden shrink-0 border border-slate-100 shadow-sm">
-                        <img
-                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&fit=crop&q=80"
+                    <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden shrink-0 border border-slate-100 shadow-sm">
+                        <Image
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&auto=format&fit=crop&q=80"
                             alt="Michael Chen"
-                            className="w-full h-full object-cover"
+                            fill
+                            sizes="(max-width: 640px) 48px, 56px"
+                            className="object-cover"
                         />
                     </div>
                     <div className="flex flex-col min-w-0 leading-tight">

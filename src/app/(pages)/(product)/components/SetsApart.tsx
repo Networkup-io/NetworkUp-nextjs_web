@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Sparkles, Brain, ChartNoAxesCombined } from "lucide-react";
 import { IntegrationsIcon } from "@/app/homepage/assets/icons";
@@ -74,9 +75,12 @@ export default function SetsApart() {
                                     {/* Lime green background Icon Block */}
                                     <div className={`flex my-10 h-15 w-15 shrink-0 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:rotate-6 group-hover:scale-105 overflow-hidden ${isStringIcon ? "" : "bg-gradient-to-b from-[#bcff8b] to-[#7ceb2a] text-white shadow-[0_4px_12px_rgba(118,225,27,0.25)]"}`}>
                                         {isStringIcon ? (
-                                            <img
+                                            <Image
                                                 src={iconVal as string}
                                                 alt={item.title}
+                                                width={60}
+                                                height={60}
+                                                sizes="60px"
                                                 className="w-full h-full object-cover rounded-2xl"
                                             />
                                         ) : (

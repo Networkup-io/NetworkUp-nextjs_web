@@ -134,24 +134,30 @@ export default function Contact() {
                             {/* Avatar Group */}
                             <div className="flex items-center">
                                 <div className="relative h-8 w-8 sm:h-10 sm:w-10 rounded-full border border-white/20 overflow-hidden shrink-0">
-                                    <img
-                                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80"
+                                    <Image
+                                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
                                         alt="Representative Headshot 1"
-                                        className="w-full h-full object-cover"
+                                        fill
+                                        sizes="(max-width: 640px) 32px, 40px"
+                                        className="object-cover"
                                     />
                                 </div>
                                 <div className="relative h-8 w-8 sm:h-10 sm:w-10 rounded-full border border-white/20 overflow-hidden shrink-0 -ml-2.5">
-                                    <img
-                                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80"
+                                    <Image
+                                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80"
                                         alt="Representative Headshot 2"
-                                        className="w-full h-full object-cover"
+                                        fill
+                                        sizes="(max-width: 640px) 32px, 40px"
+                                        className="object-cover"
                                     />
                                 </div>
                                 <div className="relative h-8 w-8 sm:h-10 sm:w-10 rounded-full border border-white/20 overflow-hidden shrink-0 -ml-2.5">
-                                    <img
-                                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&fit=crop&q=80"
+                                    <Image
+                                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80"
                                         alt="Representative Headshot 3"
-                                        className="w-full h-full object-cover"
+                                        fill
+                                        sizes="(max-width: 640px) 32px, 40px"
+                                        className="object-cover"
                                     />
                                 </div>
                                 {/* Count Badge */}

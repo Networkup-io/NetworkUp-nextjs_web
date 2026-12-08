@@ -150,11 +150,13 @@ export default function Section3() {
                         {/* Left Sidebar inside Mockup (~36% width) */}
                         <div className="w-full sm:w-[38%] bg-[#f2f4f6] border-b sm:border-b-0 sm:border-r border-[#e0e3e5] p-5 flex flex-col justify-between gap-6">
                             <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 rounded-full overflow-hidden shrink-0 border border-[#e0e3e5] shadow-2xs">
-                                    <img
-                                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&fit=crop&q=80"
+                                <div className="relative w-10 h-10 rounded-full overflow-hidden shrink-0 border border-[#e0e3e5] shadow-2xs">
+                                    <Image
+                                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&auto=format&fit=crop&q=80"
                                         alt="Sarah Johnson"
-                                        className="w-full h-full object-cover"
+                                        fill
+                                        sizes="40px"
+                                        className="object-cover"
                                     />
                                 </div>
                                 <div className="flex flex-col text-left">

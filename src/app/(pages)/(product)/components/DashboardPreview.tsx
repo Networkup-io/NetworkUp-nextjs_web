@@ -489,9 +489,12 @@ export default function DashboardPreview() {
                           }}
                           className="flex items-start gap-2"
                         >
-                          <img
-                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80"
+                          <Image
+                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
                             alt="Sarah Chen"
+                            width={26}
+                            height={26}
+                            sizes="28px"
                             className="h-6.5 w-6.5 rounded-full object-cover border border-zinc-100 shrink-0"
                           />
                           <div>
@@ -510,9 +513,12 @@ export default function DashboardPreview() {
                           }}
                           className="flex items-start gap-2"
                         >
-                          <img
-                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&fit=crop&q=80"
+                          <Image
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80"
                             alt="David Miller"
+                            width={26}
+                            height={26}
+                            sizes="28px"
                             className="h-6.5 w-6.5 rounded-full object-cover border border-zinc-100 shrink-0"
                           />
                           <div>

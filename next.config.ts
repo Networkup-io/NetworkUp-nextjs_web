@@ -1,9 +1,22 @@
 import type { NextConfig } from "next";
+import path from "path";
 
 const nextConfig: NextConfig = {
   output: 'standalone',
   experimental: {
-    optimizePackageImports: ['lucide-react', 'framer-motion'],
+    optimizePackageImports: ['lucide-react', 'framer-motion', 'react-icons'],
+  },
+  webpack: (config, { isServer }) => {
+    if (!isServer) {
+      // Skip legacy ES polyfills already native in targeted modern browsers (Chrome 111+, Safari 16.4+, Firefox 111+)
+      const emptyPolyfillPath = path.resolve(__dirname, 'src/lib/empty-polyfill.js');
+      config.resolve.alias = {
+        ...config.resolve.alias,
+        'next/dist/build/polyfills/polyfill-module': emptyPolyfillPath,
+        '../build/polyfills/polyfill-module': emptyPolyfillPath,
+      };
+    }
+    return config;
   },
   images: {
     // Serve WebP/AVIF automatically to supporting browsers

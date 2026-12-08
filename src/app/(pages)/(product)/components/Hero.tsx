@@ -1,4 +1,5 @@
 import { ArrowRight, PlayCircle } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Hero() {
@@ -55,19 +56,28 @@ export default function Hero() {
                 <div className="mt-10 flex items-center gap-4">
 
                     <div className="flex -space-x-3">
-                        <img
-                            src="https://i.pravatar.cc/40?img=1"
-                            className="h-9 w-9 rounded-full border-2 border-white"
+                        <Image
+                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=80"
+                            width={36}
+                            height={36}
+                            sizes="36px"
+                            className="h-9 w-9 rounded-full border-2 border-white object-cover"
                             alt="NetworkUp active customer profile 1"
                         />
-                        <img
-                            src="https://i.pravatar.cc/40?img=2"
-                            className="h-9 w-9 rounded-full border-2 border-white"
+                        <Image
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&auto=format&fit=crop&q=80"
+                            width={36}
+                            height={36}
+                            sizes="36px"
+                            className="h-9 w-9 rounded-full border-2 border-white object-cover"
                             alt="NetworkUp active customer profile 2"
                         />
-                        <img
-                            src="https://i.pravatar.cc/40?img=3"
-                            className="h-9 w-9 rounded-full border-2 border-white"
+                        <Image
+                            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&auto=format&fit=crop&q=80"
+                            width={36}
+                            height={36}
+                            sizes="36px"
+                            className="h-9 w-9 rounded-full border-2 border-white object-cover"
                             alt="NetworkUp active customer profile 3"
                         />
                     </div>

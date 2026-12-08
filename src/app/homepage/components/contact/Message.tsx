@@ -5,6 +5,7 @@ import {
     ChevronUp, Box, Sun, User, MessageSquare
 } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 
 interface ChatMessage {
     id: string;
@@ -905,9 +906,12 @@ export default function Message({ onClose, onNavigateToHome }: MessageProps) {
                             className={`flex gap-2 ${msg.customType ? "max-w-full w-full" : "max-w-[85%]"} ${msg.sender === "user" ? "self-end flex-row-reverse" : "self-start flex-row"}`}
                         >
                             {msg.sender === "system" && !msg.customType && (
-                                <img
+                                <Image
                                     src="/chatbot/AI-black.webp"
                                     alt="AI Assistant"
+                                    width={32}
+                                    height={32}
+                                    sizes="32px"
                                     className="w-8 h-8 m-2 rounded-l-full object-cover shrink-0 select-none"
                                 />
                             )}
@@ -942,9 +946,12 @@ export default function Message({ onClose, onNavigateToHome }: MessageProps) {
 
                     {isTyping && (
                         <div className="flex gap-2 max-w-[85%] self-start flex-row">
-                            <img
+                            <Image
                                 src="/chatbot/AI-black.webp"
                                 alt="AI Assistant"
+                                width={32}
+                                height={32}
+                                sizes="32px"
                                 className="w-8 h-8 m-2 rounded-l-full object-cover shrink-0 select-none"
                             />
                             <div className="p-3 bg-white/10 border border-white/5 text-white rounded-2xl rounded-tl-none text-[11px] leading-relaxed">
