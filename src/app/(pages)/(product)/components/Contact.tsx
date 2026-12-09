@@ -101,7 +101,7 @@ export default function Contact() {
                                 <div className="flex flex-col items-center gap-1.5">
                                     <Clock size={18} stroke="#316b00" className="shrink-0 mb-1" />
                                     <span className="text-base sm:text-xl font-extrabold text-[#191c1e] tracking-tight leading-tight">
-                                        &lt; 2 Hours
+                                        &lt; 2-Hour
                                     </span>
                                     <span className="text-[9px] sm:text-[10px] font-bold text-[#3f4a36] uppercase tracking-wide">
                                         Response Time

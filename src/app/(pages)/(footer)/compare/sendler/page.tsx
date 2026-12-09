@@ -7,12 +7,12 @@ export const metadata: Metadata = {
     description: "Compare NetworkUp and Sendler for LinkedIn automation, campaign workflows, messaging and prospect management using verified product information.",
     keywords: ["networkup vs sendler", "sendler alternative", "sendler competitors", "best sendler alternative", "linkedin automation tools comparison", "sendler vs networkup"],
     alternates: {
-        canonical: "https://networkup.io/compare/sendpilot"
+        canonical: "https://networkup.io/compare/sendler"
     },
     openGraph: {
         title: "NetworkUp vs Sendler | LinkedIn Automation Comparison",
         description: "Compare NetworkUp and Sendler for LinkedIn automation, campaign workflows, messaging and prospect management using verified product information.",
-        url: "https://networkup.io/compare/sendpilot",
+        url: "https://networkup.io/compare/sendler",
         siteName: "NetworkUp.io",
         locale: "en_US",
         type: "website",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     }
 };
 
-const sendpilotOverlap: OverlapItems = {
+const sendlerOverlap: OverlapItems = {
     left: [
         "Multi-channel outreach",
         "Automated multi-step sequences",
@@ -50,7 +50,7 @@ const sendpilotOverlap: OverlapItems = {
     ],
 };
 
-const sendpilotComparisonRows: ComparisonRow[] = [
+const sendlerComparisonRows: ComparisonRow[] = [
     {
         feature: "LinkedIn Outreach Automation",
         networkUp: "included",
@@ -153,12 +153,12 @@ const sendpilotComparisonRows: ComparisonRow[] = [
     },
 ];
 
-export default function Sendpilot() {
+export default function Sendler() {
     return (
         <Template
             competitorName="Sendler"
-            overlapItems={sendpilotOverlap}
-            comparisonRows={sendpilotComparisonRows}
+            overlapItems={sendlerOverlap}
+            comparisonRows={sendlerComparisonRows}
         />
     );
 }

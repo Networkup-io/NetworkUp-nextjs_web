@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 
 import { cardVariants, containerVariants } from '@/app/homepage/assets/icons'
 import { UnifiedInboxIcon, CampaignAnalyticsIcon, IntegrationsIcon } from "@/app/homepage/assets/icons";
@@ -69,7 +69,7 @@ export default function Features() {
                 </div>
 
                 {/* Grid Section */}
-                <motion.div
+                <m.div
                     className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
                     variants={containerVariants}
                     initial="hidden"
@@ -80,7 +80,7 @@ export default function Features() {
                         const iconVal = feature.icon;
                         const isStringIcon = typeof iconVal === "string";
                         return (
-                            <motion.div
+                            <m.div
                                 key={index}
                                 variants={cardVariants}
                                 whileHover={{ y: -6, transition: { duration: 0.2 } }}
@@ -113,10 +113,10 @@ export default function Features() {
                                 <p className="text-[16px] leading-[1.6] text-[#3f4a36] font-normal">
                                     {feature.description}
                                 </p>
-                            </motion.div>
+                            </m.div>
                         );
                     })}
-                </motion.div>
+                </m.div>
             </div>
         </section>
     );

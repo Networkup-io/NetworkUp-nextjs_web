@@ -25,7 +25,7 @@ export default function Section2() {
 
                     {/* Description */}
                     <p className="mt-6 text-base sm:text-lg text-gray-600 font-normal leading-relaxed max-w-[500px]">
-                        Smart AI Follow-ups helps you create timely, context-aware follow-up messages based on the conversation and outreach history — so every follow-up feels more relevant and less repetitive.
+                        Smart AI Follow-ups help you create timely, context-aware follow-up messages based on the conversation and outreach history — so every follow-up feels more relevant and less repetitive.
                     </p>
 
                     {/* Action Buttons */}

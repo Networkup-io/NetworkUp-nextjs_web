@@ -1,14 +1,14 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Link from "next/link";
 
 export default function CTABanner() {
     return (
         <section className="relative w-full bg-gradient-to-b from-[#031d10] to-[#011108] py-10 lg:py-15 px-6 lg:px-8 text-center text-white overflow-hidden">
             {/* Top-Left Ambient Radial Glow (384x384) */}
-            <motion.div
+            <m.div
                 initial={{ opacity: 0, scale: 0.85 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
@@ -21,7 +21,7 @@ export default function CTABanner() {
 
             <div className="mx-auto max-w-4xl flex flex-col items-center justify-center relative z-10">
                 {/* Heading */}
-                <motion.h2
+                <m.h2
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -29,10 +29,10 @@ export default function CTABanner() {
                     className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight mb-6 max-w-5xl leading-[1.1]"
                 >
                     Start growing your professional network today.
-                </motion.h2>
+                </m.h2>
 
                 {/* Subtitle */}
-                <motion.p
+                <m.p
                     initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -40,10 +40,10 @@ export default function CTABanner() {
                     className="text-[#e6e0e9] text-base sm:text-lg leading-relaxed max-w-xl mb-12 font-medium"
                 >
                     Join the high-performance revenue teams scaling their outreach with NetworkUp.io. No credit card required.
-                </motion.p>
+                </m.p>
 
                 {/* Buttons */}
-                <motion.div
+                <m.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
@@ -53,7 +53,7 @@ export default function CTABanner() {
                     <Link href="https://app.networkup.io/#/login" title="Start 14-Day Free Trial with NetworkUp" className="inline-flex items-center justify-center bg-gradient-to-b from-[#c8ff92] to-[#71e300] text-[#041c11] font-bold text-sm sm:text-base py-4 px-10 rounded-2xl shadow-[0_10px_25px_rgba(118,225,27,0.3)] hover:scale-[1.03] transition-all duration-200">
                         Start 14-Day Free Trial
                     </Link>
-                </motion.div>
+                </m.div>
             </div>
         </section>
     );

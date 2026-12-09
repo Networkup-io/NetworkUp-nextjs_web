@@ -9,7 +9,7 @@ export type FeatureStatus = "included" | "partial" | "not-available" | boolean;
 export interface CompetitorComparisonRow {
     feature: string;
     networkUp: FeatureStatus;
-    sendpilot: FeatureStatus;
+    sendler: FeatureStatus;
     waalaxy: FeatureStatus;
     dripify: FeatureStatus;
     expandi: FeatureStatus;
@@ -24,7 +24,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "LinkedIn Outreach Automation",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "included",
         dripify: "included",
         expandi: "included",
@@ -37,7 +37,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Multi-step Campaign Builder",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "included",
         dripify: "included",
         expandi: "included",
@@ -50,7 +50,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Conditional / Branching Workflows",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "partial",
         dripify: "included",
         expandi: "included",
@@ -63,7 +63,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Outreach Message Writer",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "included",
         dripify: "included",
         expandi: "included",
@@ -76,7 +76,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Lead Scoring / ICP Fit",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "partial",
         dripify: "not-available",
         expandi: "partial",
@@ -89,7 +89,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Real-time Buying Signal Detection",
         networkUp: "included",
-        sendpilot: "partial",
+        sendler: "partial",
         waalaxy: "not-available",
         dripify: "not-available",
         expandi: "partial",
@@ -102,7 +102,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Prospect / Company Research",
         networkUp: "included",
-        sendpilot: "partial",
+        sendler: "partial",
         waalaxy: "not-available",
         dripify: "not-available",
         expandi: "not-available",
@@ -115,7 +115,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Lead Discovery & Enrichment",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "included",
         dripify: "included",
         expandi: "included",
@@ -128,7 +128,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Lead Database / CRM",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "partial",
         dripify: "partial",
         expandi: "partial",
@@ -141,7 +141,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Unified LinkedIn Inbox",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "partial",
         dripify: "included",
         expandi: "included",
@@ -154,7 +154,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Conversation Analysis",
         networkUp: "included",
-        sendpilot: "partial",
+        sendler: "partial",
         waalaxy: "partial",
         dripify: "not-available",
         expandi: "not-available",
@@ -167,7 +167,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Follow-up Recommendations",
         networkUp: "included",
-        sendpilot: "partial",
+        sendler: "partial",
         waalaxy: "partial",
         dripify: "partial",
         expandi: "partial",
@@ -180,7 +180,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Campaign Optimization",
         networkUp: "included",
-        sendpilot: "partial",
+        sendler: "partial",
         waalaxy: "partial",
         dripify: "partial",
         expandi: "partial",
@@ -193,7 +193,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Campaign Health Monitoring",
         networkUp: "included",
-        sendpilot: "not-available",
+        sendler: "not-available",
         waalaxy: "not-available",
         dripify: "not-available",
         expandi: "not-available",
@@ -206,7 +206,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Predictive Campaign Simulation",
         networkUp: "included",
-        sendpilot: "not-available",
+        sendler: "not-available",
         waalaxy: "not-available",
         dripify: "not-available",
         expandi: "not-available",
@@ -219,7 +219,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "AI Help / Outreach Assistant",
         networkUp: "included",
-        sendpilot: "not-available",
+        sendler: "not-available",
         waalaxy: "partial",
         dripify: "not-available",
         expandi: "not-available",
@@ -232,7 +232,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Campaign A/B Testing & Analytics",
         networkUp: "included",
-        sendpilot: "partial",
+        sendler: "partial",
         waalaxy: "partial",
         dripify: "included",
         expandi: "included",
@@ -245,7 +245,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Multi-account Management",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "included",
         dripify: "partial",
         expandi: "included",
@@ -258,7 +258,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "Team / Workspace Collaboration",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "partial",
         dripify: "included",
         expandi: "included",
@@ -271,7 +271,7 @@ const comparisonData: CompetitorComparisonRow[] = [
     {
         feature: "CRM / Zapier / API Integrations",
         networkUp: "included",
-        sendpilot: "included",
+        sendler: "included",
         waalaxy: "included",
         dripify: "partial",
         expandi: "included",
@@ -399,7 +399,7 @@ export default function CompareAllClient() {
                                             <StatusIcon status={row.networkUp} />
                                         </div>
                                         <div className="flex justify-center items-center">
-                                            <StatusIcon status={row.sendpilot} />
+                                            <StatusIcon status={row.sendler} />
                                         </div>
                                         <div className="flex justify-center items-center">
                                             <StatusIcon status={row.waalaxy} />

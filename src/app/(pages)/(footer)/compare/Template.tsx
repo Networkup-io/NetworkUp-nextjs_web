@@ -24,7 +24,7 @@ export interface ComparisonTemplateProps {
     comparisonRows?: ComparisonRow[];
 }
 
-/** Default 2-column overlap data (SendPilot baseline) */
+/** Default 2-column overlap data (Sendler baseline) */
 export const defaultOverlapItems: OverlapItems = {
     left: [
         "Multi-channel outreach",
@@ -38,7 +38,7 @@ export const defaultOverlapItems: OverlapItems = {
     ],
 };
 
-/** Default comparison table rows (SendPilot baseline) */
+/** Default comparison table rows (Sendler baseline) */
 export const defaultComparisonRows: ComparisonRow[] = [
     {
         feature: "LinkedIn Outreach Automation",

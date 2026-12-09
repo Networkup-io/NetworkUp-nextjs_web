@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Check } from "lucide-react";
 import Link from "next/link";
 import BillingToggle from "@/app/homepage/components/BillingToggle";
@@ -117,8 +117,8 @@ export default function Pricing() {
     }
 
     return (
-        <section className="w-full bg-[#fafcf7] py-20 px-6 lg:px-8">
-            <div className="mx-auto max-w-7xl -mt-25">
+        <section className="w-full bg-[#fafcf7] pt-6 pb-20 px-6 lg:px-8">
+            <div className="mx-auto max-w-7xl">
 
                 {/* Header */}
                 <div className="flex flex-col items-center text-center mb-20">
@@ -146,7 +146,7 @@ export default function Pricing() {
                 {/* Cards Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto">
                     {plans.map((plan, index) => (
-                        <motion.div
+                        <m.div
                             key={index}
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -223,7 +223,7 @@ export default function Pricing() {
                             >
                                 {plan.buttonText}
                             </Link>
-                        </motion.div>
+                        </m.div>
                     ))}
                 </div>
             </div >

@@ -2,17 +2,19 @@
 
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import dynamic from "next/dynamic";
 import { ArrowRightIcon, ChartNoAxesCombined, MessageCircleMoreIcon, Search, SendIcon } from "lucide-react";
 import { CheckIcon } from "lucide-react";
-import Aipage from "./contact/Aipage";
-import { motion, AnimatePresence } from "framer-motion";
+import { m } from "framer-motion";
 import Link from "next/link";
+
+const Aipage = dynamic(() => import("./contact/Aipage"), { ssr: false });
 
 
 const productLinks = [
     { name: "Features", href: "/product/features" },
     { name: "Outreach", href: "/product/outreach" },
-    { name: "Convobox", href: "/product/convobox" },
+    { name: "ConvoBox", href: "/product/convobox" },
     { name: "Lead Finder", href: "/product/lead" },
     { name: "Campaigns", href: "/product/campaigns" },
 ];
@@ -33,9 +35,9 @@ const resourcesLinks = [
 ];
 
 const compareLinks = [
-    { name: "Sendler", href: "/compare/sendpilot" },
+    { name: "Sendler", href: "/compare/sendler" },
     { name: "Waalaxy", href: "/compare/waalaxy" },
-    { name: "Heyreach", href: "/compare/heyreach" },
+    { name: "HeyReach", href: "/compare/heyreach" },
     { name: "Dripify", href: "/compare/dripify" },
     { name: "Expandi", href: "/compare/expandi" },
     { name: "Reachy", href: "/compare/reachy" },
@@ -128,7 +130,7 @@ export default function Footer() {
                                         const IconComponent = object.icon;
                                         return (
                                             <React.Fragment key={index}>
-                                                <motion.div
+                                                <m.div
                                                     className="flex flex-col items-center gap-y-1.5 sm:gap-y-2 text-center w-[22%] pl-0"
                                                     initial={{ opacity: 0, scale: 0.92, y: 10 }}
                                                     whileInView={{ opacity: 1, scale: 1, y: 0 }}
@@ -146,9 +148,9 @@ export default function Footer() {
                 />
                                                     </div>
                                                     <p className="text-[9px] sm:text-xs text-[#6b7280] font-semibold lg:font-normal leading-tight">{object.title}</p>
-                                                </motion.div>
+                                                </m.div>
                                                 {index !== flowChart.length - 1 && (
-                                                    <motion.div
+                                                    <m.div
                                                         className="text-[#71EB34] text-sm sm:text-lg lg:text-xl font-bold my-0 shrink-0 select-none"
                                                         initial={{ opacity: 0, scale: 0.6 }}
                                                         whileInView={{ opacity: 1, scale: 1 }}
@@ -156,7 +158,7 @@ export default function Footer() {
                                                         transition={{ duration: 0.3, delay: 0.25 + index * 0.2 + 0.1 }}
                                                     >
                                                         →
-                                                    </motion.div>
+                                                    </m.div>
                                                 )}
                                             </React.Fragment>
                                         );
@@ -300,28 +302,19 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <AnimatePresence>
-                    {isSidebarOpen && (
-                        <>
-                            <motion.div
-                                initial={{ opacity: 0 }}
-                                animate={{ opacity: 1 }}
-                                exit={{ opacity: 0 }}
-                                className="fixed inset-0 z-40 bg-black/15 backdrop-blur-[1px]"
-                                onClick={() => setIsSidebarOpen(false)}
-                            />
-                            <motion.div
-                                initial={{ opacity: 0, y: 50, scale: 0.95 }}
-                                animate={{ opacity: 1, y: 0, scale: 1 }}
-                                exit={{ opacity: 0, y: 50, scale: 0.95 }}
-                                transition={{ duration: 0.2, ease: "easeOut" }}
-                                className="fixed bottom-12 right-6 z-50 flex flex-col items-end shadow-2xl rounded-2xl overflow-hidden bg-[#02140b] h-[75vh]"
-                            >
-                                <Aipage onClose={() => setIsSidebarOpen(false)} />
-                            </motion.div>
-                        </>
-                    )}
-                </AnimatePresence>
+                {isSidebarOpen && (
+                    <>
+                        <div
+                            className="fixed inset-0 z-40 bg-black/15 backdrop-blur-[1px] transition-opacity duration-200"
+                            onClick={() => setIsSidebarOpen(false)}
+                        />
+                        <div
+                            className="fixed bottom-12 right-6 z-50 flex flex-col items-end shadow-2xl rounded-2xl overflow-hidden bg-[#02140b] h-[75vh] transition-all duration-200"
+                        >
+                            <Aipage onClose={() => setIsSidebarOpen(false)} />
+                        </div>
+                    </>
+                )}
 
                 {/* Floating AI Button (Fixed at the bottom-right, visible on all screens of the homepage when chat is closed) */}
                 {!isSidebarOpen && (

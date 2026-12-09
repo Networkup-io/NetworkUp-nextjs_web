@@ -65,7 +65,7 @@ export default function Section1() {
                                 <SendHorizonal className="w-5 h-5 stroke-[2.2]" />
                             </div>
                             <p className="text-xs font-semibold text-gray-800 leading-tight">
-                                Run<br />Campa-<br />igns
+                                Run<br />Campaigns
                             </p>
                         </motion.div>
 
@@ -111,8 +111,8 @@ export default function Section1() {
                         width={1000}
                         height={1100}
                         className="w-full max-w-[90%] h-auto object-contain transition-transform duration-300 hover:scale-[1.01]"
-                  sizes="(max-width: 768px) 100vw, 1200px"
-                />
+                        sizes="(max-width: 768px) 100vw, 1200px"
+                    />
                 </div>
             </div>
         </section>

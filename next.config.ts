@@ -19,6 +19,15 @@ const nextConfig: NextConfig = {
     }
     return config;
   },
+  async redirects() {
+    return [
+      {
+        source: '/compare/sendpilot',
+        destination: '/compare/sendler',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     // Serve WebP/AVIF automatically to supporting browsers
     formats: ['image/avif', 'image/webp'],

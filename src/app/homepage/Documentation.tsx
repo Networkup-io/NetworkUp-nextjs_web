@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 
 export default function Documentation({
@@ -91,7 +91,7 @@ export default function Documentation({
 
                 {/* Header */}
                 <div className="flex flex-col items-center justify-center text-center">
-                    <motion.h5
+                    <m.h5
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -99,9 +99,9 @@ export default function Documentation({
                         className="text-[#304f00] uppercase tracking-wide text-sm sm:text-base font-medium my-2"
                     >
                         Documentation & Support
-                    </motion.h5>
+                    </m.h5>
 
-                    <motion.h2
+                    <m.h2
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -109,9 +109,9 @@ export default function Documentation({
                         className="text-[#191c1e] tracking-tight text-3xl sm:text-4xl md:text-5xl font-bold px-2"
                     >
                         Technical Clarity <span className="text-[#78e02b]">Demystified</span>
-                    </motion.h2>
+                    </m.h2>
 
-                    <motion.p
+                    <m.p
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -119,10 +119,10 @@ export default function Documentation({
                         className="text-[#263b00] tracking-normal text-base sm:text-lg md:text-xl font-normal my-4 px-4 leading-relaxed"
                     >
                         Everything you need to know about the most advanced AI-powered LinkedIn acceleration <br />platform
-                    </motion.p>
+                    </m.p>
 
                     {/* Accordion Wrapper Container */}
-                    <motion.div
+                    <m.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -179,7 +179,7 @@ export default function Documentation({
                                 </div>
                             );
                         })}
-                    </motion.div>
+                    </m.div>
                 </div>
             </div>
         </section>

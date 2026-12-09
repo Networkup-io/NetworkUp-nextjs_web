@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { Sparkles, Brain, ChartNoAxesCombined } from "lucide-react";
 import { IntegrationsIcon } from "@/app/homepage/assets/icons";
 
@@ -63,7 +63,7 @@ export default function SetsApart() {
                             const iconVal = item.icon;
                             const isStringIcon = typeof iconVal === "string";
                             return (
-                                <motion.div
+                                <m.div
                                     key={index}
                                     initial={{ opacity: 0, y: 30 }}
                                     whileInView={{ opacity: 1, y: 0 }}
@@ -100,7 +100,7 @@ export default function SetsApart() {
                                             {item.description}
                                         </p>
                                     </div>
-                                </motion.div>
+                                </m.div>
                             )
                         })}
                     </div>

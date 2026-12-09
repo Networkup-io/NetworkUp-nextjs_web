@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { m, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import { Sparkles, Send } from "lucide-react";
 
@@ -11,7 +11,7 @@ Core Product Modules:
 1. AI Lead Finder (/product/lead): B2B prospect discovery with ICP fit scoring, buying signal detection (funding, executive hiring), and 1-click campaign enrollment.
 2. Outreach Automation (/product/outreach): Personalized connection requests, trigger-based follow-up cadences that auto-pause on reply, and smart warmup pacing.
 3. Visual Campaign Builder (/product/campaigns): Drag-and-drop workflow canvas with conditional branching (If Connected, If Replied, If Viewed), multi-sender account pooling, and A/B copy testing.
-4. Convobox Unified Inbox (/product/convobox): Consolidates messages across all connected LinkedIn accounts into one shared cockpit with AI sentiment tagging (Interested, Not Now, Wrong Contact, Objection), collision prevention, and 1-click CRM sync (HubSpot, Salesforce, Pipedrive).
+4. ConvoBox Unified Inbox (/product/convobox): Consolidates messages across all connected LinkedIn accounts into one shared cockpit with AI sentiment tagging (Interested, Not Now, Wrong Contact, Objection), collision prevention, and 1-click CRM sync (HubSpot, Salesforce, Pipedrive).
 5. AI Features & Intelligence (/ai-features): Context-aware message writer, predictive campaign simulator, and 24/7 campaign health risk monitoring.
 
 Solutions by Persona (/solutions/*):
@@ -30,11 +30,11 @@ NetworkUp strictly adheres to LinkedIn terms of service and safety policies:
 
 Competitive Positioning (/compare/*):
 - vs. Waalaxy & Dripify: Cloud-native execution with static residential proxies (no fragile Chrome extension), multi-sender pooling, and predictive simulation.
-- vs. Expandi & Heyreach: Integrated AI Lead Finder, buying signals, and unified multi-account Convobox.
+- vs. Expandi & HeyReach: Integrated AI Lead Finder, buying signals, and unified multi-account ConvoBox.
 - vs. Apollo.io & Sales Navigator: Automates the multi-step outreach execution and conversation triage that database tools leave manual.
 
 Pricing & Plans (/pricing):
-- Starter: $21/mo ($15/mo billed annually) - 1 account, 1 active campaign, Convobox, basic analytics, Zapier CRM sync.
+- Starter: $21/mo ($15/mo billed annually) - 1 account, 1 active campaign, ConvoBox, basic analytics, Zapier CRM sync.
 - Growth: $59/mo ($49/mo billed annually) - 3 accounts, unlimited campaigns, advanced AI, native CRM sync.
 - Enterprise: $129/mo ($99/mo billed annually) - 7 accounts, custom AI workflows, API/webhooks, dedicated manager.
 - All plans include a 14-day free trial with full feature access.
@@ -42,7 +42,7 @@ Pricing & Plans (/pricing):
 Integrations & API (/resources/api-documentation):
 Native 2-way sync with HubSpot, Salesforce, Pipedrive, Zapier, Make, real-time webhooks, and REST API.`;
 
-const UNIFIED_PROMPT = "Provide a comprehensive overview of NetworkUp.io, explaining its cloud-native architecture, core product modules (Lead Finder, Campaign Builder, Convobox, AI Features), persona solutions (Sales, Agencies, Recruiters, Startups), pricing plans, and its strict LinkedIn safety model (100 weekly invite limit, 50 daily action freeze, and static residential proxy pinning).";
+const UNIFIED_PROMPT = "Provide a comprehensive overview of NetworkUp.io, explaining its cloud-native architecture, core product modules (Lead Finder, Campaign Builder, ConvoBox, AI Features), persona solutions (Sales, Agencies, Recruiters, Startups), pricing plans, and its strict LinkedIn safety model (100 weekly invite limit, 50 daily action freeze, and static residential proxy pinning).";
 
 const NOTEBOOK_LM_NOTEBOOK_ID = process.env.NEXT_PUBLIC_NOTEBOOKLM_ID || "NOTEBOOK_ID";
 const NOTEBOOK_LM_URL = `https://notebooklm.google.com/notebook/${NOTEBOOK_LM_NOTEBOOK_ID}`;
@@ -98,7 +98,7 @@ const placeholders: Record<string, string> = {
 const popularPrompts = [
     "How does the AI Lead Finder and ICP scoring work?",
     "What makes NetworkUp's cloud proxy architecture safe?",
-    "How does Convobox manage multi-account inboxes?",
+    "How does ConvoBox manage multi-account inboxes?",
     "How does NetworkUp compare to Waalaxy, Expandi & Apollo?",
     "Explain pricing plans and the 14-day free trial",
     "How do agency workspaces and sender pooling work?"
@@ -315,7 +315,7 @@ export default function PromptAssistant() {
                                 const Icon = model.icon;
                                 const isActive = selectedModel === model.name;
                                 return (
-                                    <motion.div
+                                    <m.div
                                         key={index}
                                         whileHover={{ y: -4, scale: 1.05 }}
                                         onClick={() => handleModelClick(model, index)}
@@ -336,7 +336,7 @@ export default function PromptAssistant() {
                                         <span className={`text-[10px] font-semibold tracking-wide transition-all duration-300 ${copiedIndex === index ? "text-[#a3e635] scale-105" : "text-zinc-500 group-hover:text-zinc-300"}`}>
                                             {copiedIndex === index ? (model.name === "ChatGPT" || model.name === "Claude" || model.name === "Perplexity" ? "Pre-filled!" : "Copied!") : model.name}
                                         </span>
-                                    </motion.div>
+                                    </m.div>
                                 );
                             })}
                         </div>
@@ -344,7 +344,7 @@ export default function PromptAssistant() {
 
                     {/* Right Column */}
                     <div className="flex justify-center w-full lg:w-1/2">
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, x: 20 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
@@ -389,24 +389,24 @@ export default function PromptAssistant() {
                                 </h4>
                                 <div className="flex flex-wrap gap-2 w-full sm:max-w-[500px]">
                                     {popularPrompts.map((promptText, index) => (
-                                        <motion.button
+                                        <m.button
                                             key={index}
                                             whileHover={{ x: 4, scale: 1.01 }}
                                             onClick={() => handleClick(promptText)}
                                             className="text-xs sm:text-sm text-[#e3e2e2] bg-white/5 border border-[#414a34]/20 rounded-full px-5 py-2 hover:bg-white/[0.06] hover:border-lime-500/20 transition-all duration-200 cursor-pointer flex items-center justify-between max-w-full text-left font-semibold"
                                         >
                                             <span className="font-medium tracking-wide">{promptText}</span>
-                                        </motion.button>
+                                        </m.button>
                                     ))}
                                 </div>
                             </div>
-                        </motion.div>
+                        </m.div>
                     </div>
                 </div>
                 {/* Toast Notification */}
                 <AnimatePresence>
                     {toastMessage && (
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, y: 50, scale: 0.95 }}
                             animate={{ opacity: 1, y: 0, scale: 1 }}
                             exit={{ opacity: 0, y: 20, scale: 0.95 }}
@@ -414,7 +414,7 @@ export default function PromptAssistant() {
                         >
                             <span><Sparkles size={16} /></span>
                             <span>{toastMessage}</span>
-                        </motion.div>
+                        </m.div>
                     )}
                 </AnimatePresence>
 
@@ -423,7 +423,7 @@ export default function PromptAssistant() {
                     {showInstructionModal && (
                         <>
                             {/* Backdrop */}
-                            <motion.div
+                            <m.div
                                 initial={{ opacity: 0 }}
                                 animate={{ opacity: 1 }}
                                 exit={{ opacity: 0 }}
@@ -431,7 +431,7 @@ export default function PromptAssistant() {
                                 onClick={() => setShowInstructionModal(false)}
                             />
                             {/* Modal Window */}
-                            <motion.div
+                            <m.div
                                 initial={{ opacity: 0, scale: 0.95, y: 20 }}
                                 animate={{ opacity: 1, scale: 1, y: 0 }}
                                 exit={{ opacity: 0, scale: 0.95, y: 20 }}
@@ -523,7 +523,7 @@ export default function PromptAssistant() {
                                         Got it, thanks!
                                     </button>
                                 </div>
-                            </motion.div>
+                            </m.div>
                         </>
                     )}
                 </AnimatePresence>

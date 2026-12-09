@@ -8,7 +8,7 @@ const features = [
     "AI Message Generator: Generate personalized messages that get replies.",
     "Follow-up Ideas: Get smart follow-ups and icebreakers.",
     "InMail Assistant: Write better InMails that stand out.",
-    "Improve & Optimize: Enhanced tone, clarity and impact.",
+    "Improve & Optimize: Enhance tone, clarity and impact.",
     "Save Templates: Save your best messages and reuse anytime."
 ];
 
@@ -125,7 +125,7 @@ export default function Section8() {
                             transition={{ duration: 0.5, delay: 0.45 }}
                         >
                             <div className="flex flex-col items-start w-full">
-                                <span className="text-xs sm:text-[13px] text-[#15803d] font-bold uppercase tracking-wider mb-3">AI Generated Message</span>
+                                <span className="text-xs sm:text-[13px] text-[#15803d] font-bold uppercase tracking-wider mb-3">AI-Generated Message</span>
 
                                 <div className="text-xs sm:text-sm text-black/90 leading-relaxed pr-1">
                                     <p className="mb-4">Hi Liam,</p>

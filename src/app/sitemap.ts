@@ -39,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/compare/dripify`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/compare/expandi`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/compare/reachy`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/compare/sendpilot`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/compare/sendler`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/compare/sales-navigator`, changeFrequency: 'monthly', priority: 0.8 },
 
     // Resources & Blog

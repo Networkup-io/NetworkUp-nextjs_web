@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import Image from "next/image";
 
 export default function Workflow() {
@@ -42,7 +42,7 @@ export default function Workflow() {
 
                         <div className="flex flex-col gap-5 mt-8 w-full">
                             {steps.map((step, index) => (
-                                <motion.div
+                                <m.div
                                     key={index}
                                     initial={{ opacity: 0, x: -20 }}
                                     whileInView={{ opacity: 1, x: 0 }}
@@ -61,7 +61,7 @@ export default function Workflow() {
                                             {step.description}
                                         </p>
                                     </div>
-                                </motion.div>
+                                </m.div>
                             ))}
                         </div>
                     </div>
@@ -71,7 +71,7 @@ export default function Workflow() {
                         {/* Background subtle-green glow */}
                         <div className="absolute -inset-4 bg-emerald-500/10 rounded-[2.5rem] blur-3xl" />
 
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, y: 30 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
@@ -105,10 +105,10 @@ export default function Workflow() {
                                     sizes="(max-width: 768px) 100vw, 1200px"
                                 />
                             </div>
-                        </motion.div>
+                        </m.div>
 
                         {/* Floating Neon Badge */}
-                        <motion.div
+                        <m.div
                             initial={{ scale: 0.8, opacity: 0, y: 20 }}
                             whileInView={{ scale: 1, opacity: 1, y: 0 }}
                             viewport={{ once: true }}
@@ -121,7 +121,7 @@ export default function Workflow() {
                             <span className="text-xl sm:text-3xl font-extrabold text-[#031d10] mt-1 sm:mt-1.5 tracking-tight">
                                 14 Mins
                             </span>
-                        </motion.div>
+                        </m.div>
                     </div>
 
                 </div>

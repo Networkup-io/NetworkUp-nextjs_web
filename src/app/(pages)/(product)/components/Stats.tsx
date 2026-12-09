@@ -1,22 +1,22 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 
 const stats = [
     { value: "25K+", label: "Active Users" },
     { value: "3M+", label: "Connections Made" },
-    { value: "89%", label: "Avg. Accept Rate" },
+    { value: "89%", label: "Avg. Acceptance Rate" },
     { value: "12M+", label: "Replies Generated" }
 ];
 
 export default function Stats() {
     return (
-        <section className="w-full bg-[#fafcf7] py-20 px-6 lg:px-8 bg-[radial-gradient(circle_at_top_right,_rgba(222,250,208,1)_0%,_rgba(222,250,208,0.1)300px,_rgba(222,250,208,0%)_100%)] ">
+        <section className="w-full bg-[#fafcf7] pt-20 pb-8 px-6 lg:px-8 bg-[radial-gradient(circle_at_top_right,_rgba(222,250,208,1)_0%,_rgba(222,250,208,0.1)300px,_rgba(222,250,208,0%)_100%)] ">
             <div className="mx-auto max-w-7xl">
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 sm:gap-x-10 lg:gap-x-12 gap-y-10 sm:gap-y-12 text-center">
                     {stats.map((stat, index) => (
-                        <motion.div
+                        <m.div
                             key={index}
                             initial={{ opacity: 0, y: 15 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -30,7 +30,7 @@ export default function Stats() {
                             <span className="text-[#494551] text-sm sm:text-base font-medium tracking-wide">
                                 {stat.label}
                             </span>
-                        </motion.div>
+                        </m.div>
                     ))}
                 </div>
             </div>

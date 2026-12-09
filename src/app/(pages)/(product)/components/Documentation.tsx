@@ -1,8 +1,7 @@
 "use client";
 
 import Documentation from "@/app/homepage/Documentation";
-import React, { useState } from "react";
-import { motion } from "framer-motion";
+import React from "react";
 
 const documents = [
     {

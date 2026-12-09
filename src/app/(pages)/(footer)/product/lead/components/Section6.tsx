@@ -28,7 +28,7 @@ export default function Section6() {
                         Build the Perfect Audience
                     </h2>
                     <p className="text-sm sm:text-base md:text-lg text-[#414a34] leading-relaxed mt-4 max-w-[700px]">
-                        Combine powerful boolean logic with intuitive filter chips to pinpoint your ideal customer profile with surgical precision.
+                        Combine powerful Boolean logic with intuitive filter chips to pinpoint your ideal customer profile with surgical precision.
                     </p>
                 </motion.div>
 

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { AlertTriangle, ArrowUpRight, Bell, Bot, Compass, HelpCircle, HelpCircleIcon, Inbox, LayoutDashboard, Megaphone, Search, Settings, ShieldCheck, Sparkles, UserCheck, Mail, TerminalSquare, ChevronLeft, ChevronRight, Briefcase, Landmark, ShoppingCart, GraduationCap, UserCircle2, LogOut, Rocket, PlugZap, Database, Microchip, UserSearch, RocketIcon, MessagesSquare, Radar, ChartBar, Newspaper, Menu, X } from "lucide-react";
-import { motion } from "framer-motion";
+import { m } from "framer-motion";
 import { cardVariants, containerVariants } from "@/app/homepage/assets/icons";
 import Image from "next/image"
 import { FaTools } from "react-icons/fa";
@@ -43,7 +43,7 @@ const features = [
   {
     icon: Newspaper,
     title: "Research Accounts",
-    description: "Get deep insights about companies, decision makers, and growth opportunities."
+    description: "Get deep insights about companies, decision-makers, and growth opportunities."
   },
   {
     icon: MessagesSquare,
@@ -69,7 +69,7 @@ export default function DashboardPreview() {
       {/* Browser Frame Wrapper */}
       <div className="w-full max-w-[1550px] h-auto lg:h-full flex items-center justify-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center justify-center h-auto lg:h-full w-full">
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -144,7 +144,7 @@ export default function DashboardPreview() {
                   </button>
                   <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
                     <FaTools size={13} className="text-gray-400 shrink-0" />
-                    <span>Ai Content Studio</span>
+                    <span>AI Content Studio</span>
                   </button>
                   <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium text-left transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
                     <TerminalSquare size={13} className="text-gray-400 shrink-0" />
@@ -264,7 +264,7 @@ export default function DashboardPreview() {
                 </div>
 
                 {/* Stats Grid */}
-                <motion.section
+                <m.section
                   initial="hidden"
                   whileInView="visible"
                   viewport={{ once: true }}
@@ -281,7 +281,7 @@ export default function DashboardPreview() {
                     { title: "Active Campaigns", val: "12", pct: "+3" },
                     { title: "Qualified Leads", val: "842", pct: "+22%" },
                   ].map((stat, idx) => (
-                    <motion.div
+                    <m.div
                       key={idx}
                       variants={{
                         hidden: { opacity: 0, y: 10 },
@@ -297,12 +297,12 @@ export default function DashboardPreview() {
                           {stat.pct}
                         </span>
                       </div>
-                    </motion.div>
+                    </m.div>
                   ))}
-                </motion.section>
+                </m.section>
 
                 {/* Row 1: Chart and Recent Activity */}
-                <motion.div
+                <m.div
                   initial="hidden"
                   whileInView="visible"
                   viewport={{ once: true }}
@@ -313,7 +313,7 @@ export default function DashboardPreview() {
                   className="grid grid-cols-1 lg:grid-cols-5 gap-2.5 shrink-0"
                 >
                   {/* Weekly Performance Overview Chart Card */}
-                  <motion.div
+                  <m.div
                     variants={{
                       hidden: { opacity: 0, y: 15 },
                       visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } }
@@ -325,7 +325,7 @@ export default function DashboardPreview() {
                     </div>
 
                     {/* Tooltip Overlay */}
-                    <motion.div
+                    <m.div
                       initial={{ opacity: 0, scale: 0.9, y: 5 }}
                       whileInView={{ opacity: 1, scale: 1, y: 0 }}
                       viewport={{ once: true }}
@@ -352,7 +352,7 @@ export default function DashboardPreview() {
                         <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-[#a3e635]"></span>Meetings Booked</span>
                         <span className="text-gray-500">— 4</span>
                       </div>
-                    </motion.div>
+                    </m.div>
 
                     {/* SVG Chart */}
                     <div className="h-24 w-full relative mt-1">
@@ -372,7 +372,7 @@ export default function DashboardPreview() {
                         <line x1="323.3" y1="10" x2="323.3" y2="130" stroke="#f1f5f9" strokeWidth="2" strokeDasharray="3 3" />
 
                         {/* Chart Paths */}
-                        <motion.path
+                        <m.path
                           d="M 30 108 L 66.7 95 L 103.3 90 L 140 85 L 176.7 82 L 213.3 65 L 250 47 L 286.7 57 L 323.3 34 L 360 30 L 396.7 10 L 433.3 12 L 470 12"
                           fill="none"
                           stroke="#22c55e"
@@ -384,7 +384,7 @@ export default function DashboardPreview() {
                           viewport={{ once: true }}
                           transition={{ duration: 1.5, ease: "easeOut", delay: 0.1 }}
                         />
-                        <motion.path
+                        <m.path
                           d="M 30 125 L 66.7 118 L 103.3 110 L 140 108 L 176.7 105 L 213.3 92 L 250 86 L 286.7 94 L 323.3 75 L 360 70 L 396.7 72 L 433.3 68 L 470 69"
                           fill="none"
                           stroke="#15803d"
@@ -396,7 +396,7 @@ export default function DashboardPreview() {
                           viewport={{ once: true }}
                           transition={{ duration: 1.5, ease: "easeOut", delay: 0.2 }}
                         />
-                        <motion.path
+                        <m.path
                           d="M 30 122 L 66.7 120 L 103.3 116 L 140 118 L 176.7 120 L 213.3 105 L 250 109 L 286.7 102 L 323.3 88 L 360 98 L 396.7 100 L 433.3 80 L 470 80"
                           fill="none"
                           stroke="#a3e635"
@@ -408,7 +408,7 @@ export default function DashboardPreview() {
                           viewport={{ once: true }}
                           transition={{ duration: 1.5, ease: "easeOut", delay: 0.3 }}
                         />
-                        <motion.path
+                        <m.path
                           d="M 30 123 L 66.7 115 L 103.3 112 L 140 113 L 176.7 114 L 213.3 118 L 250 107 L 286.7 98 L 323.3 117 L 360 111 L 396.7 112 L 433.3 95 L 470 95"
                           fill="none"
                           stroke="#8da33c"
@@ -420,7 +420,7 @@ export default function DashboardPreview() {
                           viewport={{ once: true }}
                           transition={{ duration: 1.5, ease: "easeOut", delay: 0.4 }}
                         />
-                        <motion.path
+                        <m.path
                           d="M 30 126 L 66.7 124 L 103.3 125 L 140 127 L 176.7 125 L 213.3 124 L 250 122 L 286.7 119 L 323.3 126 L 360 124 L 396.7 125 L 433.3 121 L 470 122"
                           fill="none"
                           stroke="#38bdf8"
@@ -434,11 +434,11 @@ export default function DashboardPreview() {
                         />
 
                         {/* Circles on active day */}
-                        <motion.circle cx="323.3" cy="34" r="4" fill="#22c55e" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.0 }} />
-                        <motion.circle cx="323.3" cy="75" r="4" fill="#15803d" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.05 }} />
-                        <motion.circle cx="323.3" cy="88" r="4" fill="#a3e635" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.1 }} />
-                        <motion.circle cx="323.3" cy="117" r="4" fill="#8da33c" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.15 }} />
-                        <motion.circle cx="323.3" cy="126" r="4" fill="#38bdf8" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.2 }} />
+                        <m.circle cx="323.3" cy="34" r="4" fill="#22c55e" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.0 }} />
+                        <m.circle cx="323.3" cy="75" r="4" fill="#15803d" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.05 }} />
+                        <m.circle cx="323.3" cy="88" r="4" fill="#a3e635" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.1 }} />
+                        <m.circle cx="323.3" cy="117" r="4" fill="#8da33c" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.15 }} />
+                        <m.circle cx="323.3" cy="126" r="4" fill="#38bdf8" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", stiffness: 200, delay: 1.2 }} />
 
                         {/* X-Axis labels */}
                         {["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((day, idx) => {
@@ -458,10 +458,10 @@ export default function DashboardPreview() {
                         })}
                       </svg>
                     </div>
-                  </motion.div>
+                  </m.div>
 
                   {/* Recent Activity Card */}
-                  <motion.div
+                  <m.div
                     variants={{
                       hidden: { opacity: 0, y: 15 },
                       visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut", delay: 0.1 } }
@@ -471,7 +471,7 @@ export default function DashboardPreview() {
                     <div>
                       <h3 className="font-extrabold text-[10px] text-gray-900 pb-1.5 border-b border-gray-100">Recent Activity</h3>
 
-                      <motion.div
+                      <m.div
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
@@ -482,7 +482,7 @@ export default function DashboardPreview() {
                         className="flex flex-col gap-2 mt-2"
                       >
                         {/* Item 1 */}
-                        <motion.div
+                        <m.div
                           variants={{
                             hidden: { opacity: 0, x: -10 },
                             visible: { opacity: 1, x: 0, transition: { duration: 0.4 } }
@@ -503,10 +503,10 @@ export default function DashboardPreview() {
                             </p>
                             <span className="text-[8px] text-gray-400 block mt-0.2">12m ago</span>
                           </div>
-                        </motion.div>
+                        </m.div>
 
                         {/* Item 2 */}
-                        <motion.div
+                        <m.div
                           variants={{
                             hidden: { opacity: 0, x: -10 },
                             visible: { opacity: 1, x: 0, transition: { duration: 0.4 } }
@@ -527,10 +527,10 @@ export default function DashboardPreview() {
                             </p>
                             <span className="text-[8px] text-gray-400 block mt-0.2">2h ago</span>
                           </div>
-                        </motion.div>
+                        </m.div>
 
                         {/* Item 3 */}
-                        <motion.div
+                        <m.div
                           variants={{
                             hidden: { opacity: 0, x: -10 },
                             visible: { opacity: 1, x: 0, transition: { duration: 0.4 } }
@@ -546,14 +546,14 @@ export default function DashboardPreview() {
                             </p>
                             <span className="text-[8px] text-gray-400 block mt-0.2">5h ago</span>
                           </div>
-                        </motion.div>
-                      </motion.div>
+                        </m.div>
+                      </m.div>
                     </div>
-                  </motion.div>
-                </motion.div>
+                  </m.div>
+                </m.div>
 
                 {/* Active Campaigns Card */}
-                <motion.div
+                <m.div
                   initial={{ opacity: 0, y: 15 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -736,11 +736,11 @@ export default function DashboardPreview() {
                       </button>
                     </div>
                   </div>
-                </motion.div>
+                </m.div>
               </div>
             </main>
-          </motion.div>
-          <motion.div
+          </m.div>
+          <m.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -749,7 +749,7 @@ export default function DashboardPreview() {
           >
             <div className="w-full h-full flex flex-col justify-center py-2 min-h-0 overflow-hidden">
               <div className="flex flex-col items-center justify-center py-1.5 gap-1 shrink-0">
-                <motion.div
+                <m.div
                   animate={{ y: [0, -6, 0] }}
                   transition={{
                     repeat: Infinity,
@@ -761,11 +761,11 @@ export default function DashboardPreview() {
                   <Image src="/product/dashboard/robot.webp" alt="robot" width={28} height={28} className="stroke-[black]/50"
                   sizes="(max-width: 768px) 32px, 48px"
                 />
-                </motion.div>
+                </m.div>
                 <h2 className="font-bold text-white text-lg text-center mb-0.5 leading-tight">Ask NetworkUp.io Anything</h2>
                 <p className="text-[#71946b] text-[10.5px] text-center max-w-[320px] mx-auto mb-3 leading-tight">Generate leads, optimize campaigns, or research any target account in seconds.</p>
               </div>
-              <motion.div
+              <m.div
                 className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-1.5"
                 variants={containerVariants}
                 initial="hidden"
@@ -775,7 +775,7 @@ export default function DashboardPreview() {
                 {features.map((feature, index) => {
                   const Icon = feature.icon;
                   return (
-                    <motion.div
+                    <m.div
                       key={index}
                       variants={cardVariants}
                       whileHover={{ y: -3, transition: { duration: 0.2 } }}
@@ -794,12 +794,12 @@ export default function DashboardPreview() {
                       <p className="text-[9px] leading-tight text-[#ffffff]/50 font-normal">
                         {feature.description}
                       </p>
-                    </motion.div>
+                    </m.div>
                   );
                 })}
-              </motion.div>
+              </m.div>
             </div>
-          </motion.div>
+          </m.div>
         </div>
       </div>
     </div>
