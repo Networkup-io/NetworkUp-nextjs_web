@@ -84,6 +84,7 @@ const plans = [
                 name: "Organization",
                 subFeatures: [
                     { text: "7 LinkedIn Accounts" },
+                    { text: "Unlimited Campaigns" },
                 ]
             },
 
