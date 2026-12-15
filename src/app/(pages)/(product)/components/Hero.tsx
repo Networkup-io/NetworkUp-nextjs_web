@@ -61,6 +61,7 @@ export default function Hero() {
                             width={36}
                             height={36}
                             sizes="36px"
+                            loading="eager"
                             className="h-9 w-9 rounded-full border-2 border-white object-cover"
                             alt="NetworkUp active customer profile 1"
                         />
@@ -69,6 +70,7 @@ export default function Hero() {
                             width={36}
                             height={36}
                             sizes="36px"
+                            loading="eager"
                             className="h-9 w-9 rounded-full border-2 border-white object-cover"
                             alt="NetworkUp active customer profile 2"
                         />
@@ -77,6 +79,7 @@ export default function Hero() {
                             width={36}
                             height={36}
                             sizes="36px"
+                            loading="eager"
                             className="h-9 w-9 rounded-full border-2 border-white object-cover"
                             alt="NetworkUp active customer profile 3"
                         />

@@ -1,8 +1,11 @@
 "use client";
 
 import React from "react";
-import { LazyMotion, domAnimation } from "framer-motion";
+import { LazyMotion } from "framer-motion";
+
+const loadFeatures = () =>
+  import("framer-motion").then((mod) => mod.domAnimation);
 
 export default function MotionProvider({ children }: { children: React.ReactNode }) {
-  return <LazyMotion features={domAnimation}>{children}</LazyMotion>;
+  return <LazyMotion features={loadFeatures}>{children}</LazyMotion>;
 }

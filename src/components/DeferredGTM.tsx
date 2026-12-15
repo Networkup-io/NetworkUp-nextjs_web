@@ -15,7 +15,6 @@ declare global {
 export default function DeferredGTM({ id }: DeferredGTMProps) {
   useEffect(() => {
     let loaded = false;
-    let idleId: number | undefined;
     let timerId: ReturnType<typeof setTimeout> | undefined;
 
     const events: (keyof WindowEventMap)[] = [
@@ -23,13 +22,12 @@ export default function DeferredGTM({ id }: DeferredGTMProps) {
       "keydown",
       "scroll",
       "touchstart",
+      "wheel",
     ];
 
     const cleanup = () => {
       events.forEach((event) => window.removeEventListener(event, loadGTM));
-      if (idleId !== undefined && "cancelIdleCallback" in window) {
-        window.cancelIdleCallback(idleId);
-      }
+      window.removeEventListener("load", scheduleFallback);
       if (timerId !== undefined) {
         clearTimeout(timerId);
       }
@@ -52,19 +50,13 @@ export default function DeferredGTM({ id }: DeferredGTMProps) {
       document.head.appendChild(script);
     };
 
+    const scheduleFallback = () => {
+      timerId = setTimeout(loadGTM, 7500);
+    };
+
     events.forEach((event) =>
       window.addEventListener(event, loadGTM, { passive: true, once: true })
     );
-
-    const scheduleFallback = () => {
-      if ("requestIdleCallback" in window) {
-        idleId = window.requestIdleCallback(() => {
-          timerId = setTimeout(loadGTM, 1500);
-        }, { timeout: 4000 });
-      } else {
-        timerId = setTimeout(loadGTM, 4000);
-      }
-    };
 
     if (document.readyState === "complete") {
       scheduleFallback();
@@ -72,10 +64,7 @@ export default function DeferredGTM({ id }: DeferredGTMProps) {
       window.addEventListener("load", scheduleFallback, { once: true });
     }
 
-    return () => {
-      cleanup();
-      window.removeEventListener("load", scheduleFallback);
-    };
+    return cleanup;
   }, [id]);
 
   return null;

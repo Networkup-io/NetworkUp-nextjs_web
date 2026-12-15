@@ -70,7 +70,7 @@ export default function DashboardPreview() {
       <div className="w-full max-w-[1550px] h-auto lg:h-full flex items-center justify-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center justify-center h-auto lg:h-full w-full">
           <m.div
-            initial={{ opacity: 0, y: 40 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: "easeOut" }}
@@ -265,7 +265,7 @@ export default function DashboardPreview() {
 
                 {/* Stats Grid */}
                 <m.section
-                  initial="hidden"
+                  initial={false}
                   whileInView="visible"
                   viewport={{ once: true }}
                   variants={{
@@ -303,7 +303,7 @@ export default function DashboardPreview() {
 
                 {/* Row 1: Chart and Recent Activity */}
                 <m.div
-                  initial="hidden"
+                  initial={false}
                   whileInView="visible"
                   viewport={{ once: true }}
                   variants={{
@@ -472,7 +472,7 @@ export default function DashboardPreview() {
                       <h3 className="font-extrabold text-[10px] text-gray-900 pb-1.5 border-b border-gray-100">Recent Activity</h3>
 
                       <m.div
-                        initial="hidden"
+                        initial={false}
                         whileInView="visible"
                         viewport={{ once: true }}
                         variants={{
@@ -741,7 +741,7 @@ export default function DashboardPreview() {
             </main>
           </m.div>
           <m.div
-            initial={{ opacity: 0, x: 50 }}
+            initial={false}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: "easeOut" }}
@@ -768,7 +768,7 @@ export default function DashboardPreview() {
               <m.div
                 className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-1.5"
                 variants={containerVariants}
-                initial="hidden"
+                initial={false}
                 whileInView="visible"
                 viewport={{ once: true, margin: "-100px" }}
               >
