@@ -253,11 +253,11 @@ export default function Section1Template(props: Section1TemplateProps) {
                                     }
                                     width={imageWidth}
                                     height={imageHeight}
-                                    priority={imagePriority}
+                                    preload={imagePriority}
                                     className={`w-full h-auto max-w-[620px] object-contain drop-shadow-sm transition-transform duration-300 hover:scale-[1.01] ${imageClassName || ""
                                         }`}
-                  sizes="(max-width: 768px) 100vw, 1200px"
-                />
+                                    sizes="(max-width: 1024px) 100vw, 620px"
+                                />
                             </div>
                         ) : null}
                     </motion.div>

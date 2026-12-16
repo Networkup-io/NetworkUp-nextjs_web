@@ -51,9 +51,10 @@ export default function Navbar() {
                             alt="NetworkUp Logo"
                             width={38}
                             height={38}
+                            preload
                             style={{ height: "auto" }}
-                  sizes="(max-width: 768px) 48px, 96px"
-                />
+                            sizes="38px"
+                        />
                         <span className="text-xl lg:text-2xl font-bold font-[family-name:var(--font-comfortaa)] scale-105 text-[#3d6f19]">
                             NetworkUp<span className="text-[#3d6f19] font-base font-normal tracking-tight">.io</span>
                         </span>

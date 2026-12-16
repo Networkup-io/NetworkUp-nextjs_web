@@ -151,8 +151,9 @@ export default function Section2() {
                     alt="Campaigns"
                     width={2000}
                     height={2000}
+                    preload
                     className="w-full h-auto object-contain"
-                  sizes="(max-width: 768px) 100vw, 700px"
+                    sizes="(max-width: 768px) 100vw, 1152px"
                 />
             </motion.div>
         </section>

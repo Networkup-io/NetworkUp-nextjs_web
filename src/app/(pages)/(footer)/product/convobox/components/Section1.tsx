@@ -110,8 +110,9 @@ export default function Section1() {
                         alt="ConvoBox Inbox"
                         width={1000}
                         height={1100}
+                        preload
                         className="w-full max-w-[90%] h-auto object-contain transition-transform duration-300 hover:scale-[1.01]"
-                        sizes="(max-width: 768px) 100vw, 1200px"
+                        sizes="(max-width: 1024px) 90vw, 750px"
                     />
                 </div>
             </div>
