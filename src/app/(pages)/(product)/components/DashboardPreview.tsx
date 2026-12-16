@@ -116,7 +116,7 @@ export default function DashboardPreview() {
 
                 {/* Sidebar Links */}
                 <nav className="space-y-1.5">
-                  <div className="uppercase text-[9px] tracking-wider text-gray-300/60 px-2 pt-1 pb-0.5">Home</div>
+                  <div className="uppercase text-[9px] tracking-wider text-gray-300/90 px-2 pt-1 pb-0.5">Home</div>
                   <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white/10 text-white shadow-[10px] ring-1 ring-white/10" onClick={() => setIsSidebarOpen(false)}>
                     <LayoutDashboard size={13} className="text-lime-400 shrink-0" />
                     <span>Dashboard</span>
@@ -137,7 +137,7 @@ export default function DashboardPreview() {
                     <span>Discover</span>
                   </button>
 
-                  <div className="uppercase text-[9px] tracking-wider text-gray-300/60 px-2 pt-3 pb-0.5">Automation</div>
+                  <div className="uppercase text-[9px] tracking-wider text-gray-300/90 px-2 pt-3 pb-0.5">Automation</div>
                   <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
                     <Rocket size={13} className="text-gray-400 shrink-0" />
                     <span>Campaigns</span>
@@ -151,7 +151,7 @@ export default function DashboardPreview() {
                     <span className="whitespace-nowrap">Engagement Automation</span>
                   </button>
 
-                  <div className="w-full flex items-center gap-2 px-2 pt-3 pb-0.5 text-[9px] tracking-wider font-medium text-gray-300/60">
+                  <div className="w-full flex items-center gap-2 px-2 pt-3 pb-0.5 text-[9px] tracking-wider font-medium text-gray-300/90">
                     <Sparkles size={12} className="text-gray-400 shrink-0" />
                     <span>AI COPILOT</span>
                   </div>
@@ -163,7 +163,7 @@ export default function DashboardPreview() {
                     <span className="bg-lime-400 text-black font-bold text-[8px] px-1.5 py-0.5 rounded-full">New</span>
                   </button>
 
-                  <div className="uppercase text-[9px] tracking-wider text-gray-300/60 px-2 pt-3 pb-0.5">Administration</div>
+                  <div className="uppercase text-[9px] tracking-wider text-gray-300/90 px-2 pt-3 pb-0.5">Administration</div>
                   <button className="w-full flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all text-gray-300 hover:bg-white/5 hover:text-white" onClick={() => setIsSidebarOpen(false)}>
                     <Microchip size={13} className="text-gray-400 shrink-0" />
                     <span>Integration</span>
@@ -258,8 +258,8 @@ export default function DashboardPreview() {
                   <h2 className="text-sm sm:text-base font-extrabold text-gray-950 flex flex-wrap items-center gap-1">
                     Welcome back, <span className="text-[#0c240f]">Marcus Reyes</span>!👋
                   </h2>
-                  <p className="text-[10px] sm:text-xs text-gray-500 mt-0.5 leading-none">
-                    Your LinkedIn network grew by <span className="font-semibold text-lime-400">12%</span> this week. You have <span className="font-semibold text-lime-400">3 pending</span> campaign approvals.
+                  <p className="text-[10px] sm:text-xs text-gray-600 mt-0.5 leading-none">
+                    Your LinkedIn network grew by <span className="font-semibold text-[#3f6212]">12%</span> this week. You have <span className="font-semibold text-[#3f6212]">3 pending</span> campaign approvals.
                   </p>
                 </div>
 
@@ -290,10 +290,10 @@ export default function DashboardPreview() {
                       whileHover={{ y: -1.5, scale: 1.01 }}
                       className={`bg-white border border-gray-200/80 p-1.5 sm:p-2 rounded-xl shadow-sm transition-all duration-200 hover:shadow-md cursor-pointer ${idx === 4 ? "col-span-2 sm:col-span-1" : ""}`}
                     >
-                      <p className="text-[8px] font-bold text-gray-400 tracking-tight uppercase leading-none truncate">{stat.title}</p>
+                      <p className="text-[8px] font-bold text-gray-600 tracking-tight uppercase leading-none truncate">{stat.title}</p>
                       <div className="flex items-baseline justify-between mt-1 gap-0.5">
                         <span className="text-xs sm:text-sm font-black text-gray-900 leading-none">{stat.val}</span>
-                        <span className="text-[8px] font-extrabold text-emerald-500 px-1 py-0.2 rounded-full leading-none">
+                        <span className="text-[8px] font-extrabold text-emerald-700 px-1 py-0.2 rounded-full leading-none">
                           {stat.pct}
                         </span>
                       </div>
@@ -334,23 +334,23 @@ export default function DashboardPreview() {
                     >
                       <div className="flex items-center justify-between">
                         <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-[#22c55e]"></span>Connections Sent</span>
-                        <span className="text-gray-500">— 96</span>
+                        <span className="text-gray-600">— 96</span>
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-[#15803d]"></span>Connections Accepted</span>
-                        <span className="text-gray-500">— 55</span>
+                        <span className="text-gray-600">— 55</span>
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-[#a3e635]"></span>Messages Sent</span>
-                        <span className="text-gray-500">— 42</span>
+                        <span className="text-gray-600">— 42</span>
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-[#a3e635]"></span>Replies Received</span>
-                        <span className="text-gray-500">— 13</span>
+                        <span className="text-gray-600">— 13</span>
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-[#a3e635]"></span>Meetings Booked</span>
-                        <span className="text-gray-500">— 4</span>
+                        <span className="text-gray-600">— 4</span>
                       </div>
                     </m.div>
 
@@ -363,7 +363,7 @@ export default function DashboardPreview() {
                           return (
                             <g key={val}>
                               <line x1="30" y1={y} x2="480" y2={y} stroke="#f3f4f6" strokeWidth="1" strokeDasharray="2 2" />
-                              <text x="20" y={y} textAnchor="end" dominantBaseline="middle" className="text-[7px] font-bold text-gray-400">{val}</text>
+                              <text x="20" y={y} textAnchor="end" dominantBaseline="middle" className="text-[7px] font-bold fill-gray-600 text-gray-600">{val}</text>
                             </g>
                           );
                         })}
@@ -450,7 +450,7 @@ export default function DashboardPreview() {
                               x={x}
                               y="148"
                               textAnchor="middle"
-                              className={`text-[7px] font-bold ${isFri ? "text-gray-900 font-extrabold" : "text-gray-400"}`}
+                              className={`text-[7px] font-bold ${isFri ? "fill-gray-900 text-gray-900 font-extrabold" : "fill-gray-600 text-gray-600"}`}
                             >
                               {day}
                             </text>
@@ -501,7 +501,7 @@ export default function DashboardPreview() {
                             <p className="text-[9px] font-bold text-gray-900 leading-snug">
                               Sarah Chen accepted your connection request.
                             </p>
-                            <span className="text-[8px] text-gray-400 block mt-0.2">12m ago</span>
+                            <span className="text-[8px] text-gray-600 block mt-0.2">12m ago</span>
                           </div>
                         </m.div>
 
@@ -525,7 +525,7 @@ export default function DashboardPreview() {
                             <p className="text-[9px] font-bold text-gray-900 leading-snug">
                               David Miller replied to your campaign message.
                             </p>
-                            <span className="text-[8px] text-gray-400 block mt-0.2">2h ago</span>
+                            <span className="text-[8px] text-gray-600 block mt-0.2">2h ago</span>
                           </div>
                         </m.div>
 
@@ -544,7 +544,7 @@ export default function DashboardPreview() {
                             <p className="text-[9px] font-bold text-gray-900 leading-snug">
                               AI optimized 14 lead descriptions for Discover.
                             </p>
-                            <span className="text-[8px] text-gray-400 block mt-0.2">5h ago</span>
+                            <span className="text-[8px] text-gray-600 block mt-0.2">5h ago</span>
                           </div>
                         </m.div>
                       </m.div>
@@ -569,7 +569,7 @@ export default function DashboardPreview() {
                     {/* Setting a min-width on the table guarantees columns have breathing room */}
                     <table className="w-full text-left border-collapse min-w-[640px]">
                       <thead>
-                        <tr className="border-b border-gray-100 text-[8px] font-bold text-gray-400 uppercase tracking-wider whitespace-nowrap">
+                        <tr className="border-b border-gray-100 text-[8px] font-bold text-gray-600 uppercase tracking-wider whitespace-nowrap">
                           <th className="pb-1 font-bold text-left w-[35%]">Campaign Name</th>
                           <th className="pb-1 font-bold text-left w-[10%]">Status</th>
                           <th className="pb-1 font-bold text-left w-[15%]">Progress</th>
@@ -588,7 +588,7 @@ export default function DashboardPreview() {
                             {/* max-w layout rule keeps long titles from throwing off the column grid */}
                             <div className="max-w-[200px] truncate">
                               <p className="font-bold text-gray-900 leading-snug truncate">Healthcare Decision Makers Q2</p>
-                              <span className="text-[8px] text-gray-400 block mt-0.2">Created 2d ago • LinkedIn</span>
+                              <span className="text-[8px] text-gray-600 block mt-0.2">Created 2d ago • LinkedIn</span>
                             </div>
                           </td>
                           <td className="py-1.5 pr-4">
@@ -608,7 +608,7 @@ export default function DashboardPreview() {
                             <span className="text-gray-900 font-bold">2,450</span>/3,500
                           </td>
                           <td className="py-1.5 pr-4 text-[9.5px] font-bold text-gray-900">
-                            1,642 <span className="text-emerald-600 text-[8px] font-bold ml-0.5">(67.2%)</span>
+                            1,642 <span className="text-emerald-700 text-[8px] font-bold ml-0.5">(67.2%)</span>
                           </td>
                           <td className="py-1.5 text-[9.5px] font-bold text-gray-900">12.4%</td>
                         </tr>
@@ -621,7 +621,7 @@ export default function DashboardPreview() {
                             </div>
                             <div className="max-w-[200px] truncate">
                               <p className="font-bold text-gray-900 leading-snug truncate">FinTech Series A Founders</p>
-                              <span className="text-[8px] text-gray-400 block mt-0.2">Created 5d ago • Email</span>
+                              <span className="text-[8px] text-gray-600 block mt-0.2">Created 5d ago • Email</span>
                             </div>
                           </td>
                           <td className="py-1.5 pr-4">
@@ -641,7 +641,7 @@ export default function DashboardPreview() {
                             <span className="text-gray-900 font-bold">840</span>/2,600
                           </td>
                           <td className="py-1.5 pr-4 text-[9.5px] font-bold text-gray-900">
-                            210 <span className="text-emerald-600 text-[8px] font-bold ml-0.5">(25.0%)</span>
+                            210 <span className="text-emerald-700 text-[8px] font-bold ml-0.5">(25.0%)</span>
                           </td>
                           <td className="py-1.5 text-[9.5px] font-bold text-gray-900">8.1%</td>
                         </tr>
@@ -654,7 +654,7 @@ export default function DashboardPreview() {
                             </div>
                             <div className="max-w-[200px] truncate">
                               <p className="font-bold text-gray-900 leading-snug truncate">D2C Brand Acquisition</p>
-                              <span className="text-[8px] text-gray-400 block mt-0.2">Created 1w ago • Omni</span>
+                              <span className="text-[8px] text-gray-600 block mt-0.2">Created 1w ago • Omni</span>
                             </div>
                           </td>
                           <td className="py-1.5 pr-4">
@@ -674,7 +674,7 @@ export default function DashboardPreview() {
                             <span className="text-gray-900 font-bold">4,750</span>/5,000
                           </td>
                           <td className="py-1.5 pr-4 text-[9.5px] font-bold text-gray-900">
-                            3,240 <span className="text-emerald-600 text-[8px] font-bold ml-0.5">(68.2%)</span>
+                            3,240 <span className="text-emerald-700 text-[8px] font-bold ml-0.5">(68.2%)</span>
                           </td>
                           <td className="py-1.5 text-[9.5px] font-bold text-gray-900">15.7%</td>
                         </tr>
@@ -687,7 +687,7 @@ export default function DashboardPreview() {
                             </div>
                             <div className="max-w-[200px] truncate">
                               <p className="font-bold text-gray-900 leading-snug truncate">K-12 District Superintendents</p>
-                              <span className="text-[8px] text-gray-400 block mt-0.2">Created 3d ago • LinkedIn</span>
+                              <span className="text-[8px] text-gray-600 block mt-0.2">Created 3d ago • LinkedIn</span>
                             </div>
                           </td>
                           <td className="py-1.5 pr-4">
@@ -707,7 +707,7 @@ export default function DashboardPreview() {
                             <span className="text-gray-900 font-bold">152</span>/1,200
                           </td>
                           <td className="py-1.5 pr-4 text-[9.5px] font-bold text-gray-900">
-                            48 <span className="text-emerald-600 text-[8px] font-bold ml-0.5">(31.5%)</span>
+                            48 <span className="text-emerald-700 text-[8px] font-bold ml-0.5">(31.5%)</span>
                           </td>
                           <td className="py-1.5 text-[9.5px] font-bold text-gray-900">4.8%</td>
                         </tr>
@@ -716,7 +716,7 @@ export default function DashboardPreview() {
                   </div>
 
                   {/* Pagination Footer */}
-                  <div className="flex items-center justify-between border-t border-gray-100 pt-1.5 mt-1.5 text-[8.5px] text-gray-400">
+                  <div className="flex items-center justify-between border-t border-gray-100 pt-1.5 mt-1.5 text-[8.5px] text-gray-600">
                     <span>Showing 4 of 12 active campaigns</span>
                     <div className="flex items-center gap-1.5">
                       <button
@@ -763,7 +763,7 @@ export default function DashboardPreview() {
                 />
                 </m.div>
                 <h2 className="font-bold text-white text-lg text-center mb-0.5 leading-tight">Ask NetworkUp.io Anything</h2>
-                <p className="text-[#71946b] text-[10.5px] text-center max-w-[320px] mx-auto mb-3 leading-tight">Generate leads, optimize campaigns, or research any target account in seconds.</p>
+                <p className="text-[#9ec496] text-[10.5px] text-center max-w-[320px] mx-auto mb-3 leading-tight">Generate leads, optimize campaigns, or research any target account in seconds.</p>
               </div>
               <m.div
                 className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-1.5"
@@ -791,7 +791,7 @@ export default function DashboardPreview() {
                       <h3 className="text-[11px] font-bold text-white tracking-tight mb-1 truncate">
                         {feature.title}
                       </h3>
-                      <p className="text-[9px] leading-tight text-[#ffffff]/50 font-normal">
+                      <p className="text-[9px] leading-tight text-[#ffffff]/75 font-normal">
                         {feature.description}
                       </p>
                     </m.div>
