@@ -15,7 +15,7 @@ const section6Data = [
     },
     {
         question: "Does NetworkUp.io support agencies?",
-        answer: "Yes, Agencies can manage mulitple clients, campaigns, and workspaces from one dashboard."
+        answer: "Yes, Agencies can manage multiple clients, campaigns, and workspaces from one dashboard."
     },
     {
         question: "Can I manage multiple LinkedIn accounts?",

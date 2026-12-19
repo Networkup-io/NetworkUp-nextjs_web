@@ -89,7 +89,7 @@ export default function Workflow() {
 
                                 {/* URL Box */}
                                 <div className="text-[11px] text-zinc-500 border border-emerald-950/40 px-4 sm:px-10 py-1 rounded-full font-mono select-none shadow-inner w-44 sm:w-56 text-center truncate mx-2">
-                                    networkup.ai/dashboard
+                                    networkup.io/dashboard
                                 </div>
                                 <div className="w-10 sm:w-14 shrink-0" /> {/* Spacer */}
                             </div>

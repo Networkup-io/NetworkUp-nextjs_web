@@ -2,7 +2,7 @@ import Documentation from "@/app/homepage/Documentation";
 
 const Pricingdocuments: Array<{ question: string; answer: string }> = [
     {
-        "question": "Can i change my subscription at any time?",
+        "question": "Can I change my subscription at any time?",
         "answer": "Yes. You can upgrade or downgrade your plan whenever your business needs change. Any billing adjustments are automatically applied to your next billing cycle."
     },
     {

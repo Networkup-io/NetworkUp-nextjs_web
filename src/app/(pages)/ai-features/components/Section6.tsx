@@ -19,7 +19,7 @@ const section6Data = [
     },
     {
         question: "Is my LinkedIn account protected?",
-        answer: "Yes. We include smart limits and safety features desgined to support responsible automation."
+        answer: "Yes. We include smart limits and safety features designed to support responsible automation."
     }
 ]
 

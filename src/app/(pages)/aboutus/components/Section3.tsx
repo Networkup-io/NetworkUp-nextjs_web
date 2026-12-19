@@ -11,7 +11,7 @@ const section3Data = [
     {
         icon: ShieldCheck,
         title: "Trust & Safety",
-        description: "We priortize account safety, data security, and ethical automation."
+        description: "We prioritize account safety, data security, and ethical automation."
     },
     {
         icon: Zap,
@@ -21,7 +21,7 @@ const section3Data = [
     {
         icon: Heart,
         title: "Simplicity",
-        description: "Powerful doesn' have to be complicated. We keep things simple and intuitive."
+        description: "Powerful doesn't have to be complicated. We keep things simple and intuitive."
     }
 ]
 
