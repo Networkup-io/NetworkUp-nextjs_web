@@ -86,19 +86,22 @@ NetworkUp solves the #1 existential risk of LinkedIn automation—account bans, 
 NetworkUp offers transparent pricing with no hidden onboarding fees or setup costs. All plans include a 14-day free trial.
 
 ### Starter Plan
-- **Price**: $21/month ($15/month when billed annually — 28% savings)
-- **Target Audience**: Solo entrepreneurs, independent recruiters, and founders initiating outreach.
-- **Features**: 1 LinkedIn account, 1 active campaign, AI Outreach Writer, prospect discovery, Convobox inbox, Zapier sync, standard support.
+- **Price**: $21/month ($199/year — Save 21%)
+- **Monthly Allowance**: 1,000 Credits (Database Export Capacity: Up to 500 contacts per month)
+- **Target Audience**: Designed for individuals and small businesses starting with LinkedIn prospecting and outreach.
+- **Features**: 1 LinkedIn account, 1 active campaign, AI Outreach Writer, multi-step campaign builder, prospect discovery, AI Content Generation (Free), basic campaign analytics, database export, Lead Extractor, post engagement automation.
 
 ### Growth Plan (Most Popular)
-- **Price**: $59/month ($49/month when billed annually)
-- **Target Audience**: High-velocity sales teams, agency pods, and growing startups.
-- **Features**: 3 LinkedIn accounts, unlimited campaigns, sequence branching, AI health monitoring, predictive simulation, native CRM sync (HubSpot, Salesforce), priority support.
+- **Price**: $59/month ($559/year — Save 21%)
+- **Monthly Allowance**: 3,000 Credits (Database Export Capacity: Up to 1,500 contacts per month)
+- **Target Audience**: Designed for growing businesses and professional sales teams that require advanced automation and prospecting capabilities.
+- **Features**: 3 LinkedIn accounts, unlimited campaigns, AI Outreach Writer, advanced AI personalization, sequence branching, AI Content Generation (Free), Unified Inbox, campaign analytics, integrations & API access, database export, Lead Extractor, post engagement automation.
 
 ### Enterprise Plan
-- **Price**: $129/month ($99/month when billed annually)
-- **Target Audience**: Large sales organizations, recruiting firms, and lead generation agencies.
-- **Features**: 7 LinkedIn accounts, custom AI workflows, dedicated residential proxy pools, SSO / SAML authentication, audit logging, dedicated account manager.
+- **Price**: $129/month ($1,239/year — Save 20%)
+- **Monthly Allowance**: 8,000 Credits (Database Export Capacity: Up to 4,000 contacts per month)
+- **Target Audience**: Designed for agencies and organizations requiring advanced AI automation, multiple LinkedIn accounts, and scalable prospecting capabilities.
+- **Features**: 7 LinkedIn accounts, unlimited campaigns, AI Outreach Writer, advanced AI personalization, sequence branching, custom AI workflows, AI health monitoring, AI Content Generation (Free), Unified Inbox, campaign analytics, integrations & API access, database export, Lead Extractor, post engagement automation, SSO / SAML authentication, dedicated success manager.
 
 ---
 

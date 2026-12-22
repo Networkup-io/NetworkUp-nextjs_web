@@ -5,110 +5,8 @@ import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 import Link from "next/link";
 import BillingToggle from "@/app/homepage/components/BillingToggle";
-
-const plans = [
-    {
-        name: "Starter",
-        subtitle: "Perfect for individuals.",
-        price: ["21", "15"],
-        features: [
-            {
-                name: "Account Management",
-                subFeatures: [
-                    { text: "1 LinkedIn Account" },
-                    { text: "1 Active Campaign" }
-                ]
-            },
-
-            {
-                name: "Outreach",
-                subFeatures: [
-                    { text: "AI Outreach Writer" },
-                    { text: "Multi-step Campaign Builder" },
-                    { text: "Prospect Discovery" },
-                ]
-            },
-
-            {
-                name: "Platform",
-                subFeatures: [
-                    { text: "Basic Analytics" }
-                ]
-            }
-        ],
-        buttonText: "Get Started",
-        popular: false
-    },
-    {
-        name: "Growth",
-        subtitle: "For professional sales teams.",
-        price: ["59", "49"],
-        features: [
-
-            {
-                name: "Account Management",
-                subFeatures: [
-                    { text: "3 LinkedIn Accounts" },
-                    { text: "Unlimited Campaigns" },
-                ]
-            },
-
-            {
-                name: "AI & Automation",
-                subFeatures: [
-                    { text: "Advanced AI Personalization" },
-                    { text: "Sequence Branching" }
-                ]
-            },
-
-            {
-                name: "Platform",
-                subFeatures: [
-                    { text: "Unified Inbox" },
-                    { text: "Campaign Analytics" },
-                    { text: "Integrations & API Access" }
-                ]
-            }
-        ],
-        buttonText: "Start Free Trial",
-        popular: true
-    },
-    {
-        name: "Enterprise",
-        subtitle: "For organizations at scale.",
-        price: ["129", "99"],
-        features: [
-
-            {
-                name: "Organization",
-                subFeatures: [
-                    { text: "7 LinkedIn Accounts" },
-                    { text: "Unlimited Campaigns" },
-                ]
-            },
-
-            {
-                name: "Enterprise AI",
-                subFeatures: [
-                    { text: "Custom AI Workflows" },
-                    { text: "AI Health Monitoring" },
-                    { text: "Custom Automation Logic" }
-                ]
-            },
-
-            {
-                name: "Security & Support",
-                subFeatures: [
-                    { text: "SSO / SAML Authentication" },
-                    { text: "Audit Logs & Compliance" },
-                    { text: "Dedicated Success Manager" }
-                ]
-            }
-        ],
-        buttonText: "Get Started",
-        popular: false
-    }
-];
+import HowCreditsWorkCard from "@/components/HowCreditsWorkCard";
+import { pricingPlans } from "@/data/pricingPlans";
 
 export default function Price() {
     const [billingType, setBillingType] = useState('monthly');
@@ -139,14 +37,14 @@ export default function Price() {
                             variant="light"
                         />
                         <span className="text-[#253a00] text-sm sm:text-base font-bold leading-relaxed">Yearly</span>
-                        <span className="text-[#3d6f19] text-sm md:text-md font-bold leading-relaxed">(20% OFF)</span>
+                        <span className="text-[#3d6f19] text-sm md:text-md font-bold leading-relaxed">(Save up to 21%)</span>
                     </div>
 
                 </div>
 
                 {/* Cards Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto">
-                    {plans.map((plan, index) => (
+                    {pricingPlans.map((plan, index) => (
                         <motion.div
                             key={index}
                             initial={{ opacity: 0, y: 30 }}
@@ -176,25 +74,32 @@ export default function Price() {
                                 </div>
 
                                 {/* Price */}
-                                <div className="flex flex-col mb-10 gap-1">
-                                    <div className="flex items-baseline text-[#1a1a1a]">
+                                <div className="flex flex-col mb-8 gap-2">
+                                    <div className="flex items-baseline gap-2 text-[#1a1a1a]">
                                         <span className="text-4xl sm:text-5xl font-bold tracking-tight">
-                                            ${`${billingType === "monthly" ? plan.price[0] : plan.price[1]}`}
+                                            ${billingType === "monthly" ? plan.monthlyPrice : plan.annualPrice}
                                         </span>
-                                        <span className="text-[#1a1a1a] text-sm ml-2">
-                                            /mo
+                                        <span className="text-[#1a1a1a] text-sm">
+                                            /{billingType === "monthly" ? "month" : "year"}
                                         </span>
+                                        {billingType === "yearly" && (
+                                            <span className="ml-1 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#e5ffc4] text-[#365314] border border-[#6ba00f]/30">
+                                                {plan.annualSavings}
+                                            </span>
+                                        )}
                                     </div>
+                                    <p className="text-xs font-semibold text-[#1a1a1a] bg-[#eff8e3] border border-[#6ba00f]/20 rounded-lg px-3 py-1.5 w-fit mt-1">
+                                        Monthly allowance: {plan.monthlyAllowance}
+                                    </p>
                                 </div>
 
 
                                 {/* Features List */}
-                                <ul className="space-y-4 mb-8">
+                                <ul className="space-y-4 mb-6">
                                     {plan.features.map((feature, fIndex) => (
                                         <li
                                             key={fIndex}
-                                            className={`flex flex-col items-start gap-3 text-sm ${plan.popular ? "font-[550]" : "font-medium"} tracking-wide
-                                                }`}
+                                            className={`flex flex-col items-start gap-3 text-sm ${plan.popular ? "font-[550]" : "font-medium"} tracking-wide`}
                                         >
                                             <h3 className="text-md font-bold text-black uppercase tracking-tight">{feature.name}</h3>
                                             <hr className={`${plan.popular ? "border-[#9fff00]/20" : "border-[#1c2f00]/30"} w-[80%] text-center`} />
@@ -219,7 +124,7 @@ export default function Price() {
                             <Link
                                 href="/subscription"
                                 aria-label={`${plan.buttonText} for ${plan.name} Plan`}
-                                className={`w-full text-center py-4 px-6 rounded-2xl font-bold text-sm tracking-wide transition-all duration-200 ${plan.popular ? "bg-gradient-to-b from-[#e2f7c1] to-[#8bdd0a] hover:bg-[#68c617] text-[#031d10] shadow-[0_4px_12px_rgba(118,225,27,0.25)] hover:scale-[1.01]" : "bg-white border border-[#7d7d7d] text-[#1f1f1f] hover:bg-zinc-50 hover:border-zinc-300"
+                                className={`block w-full text-center py-4 px-6 rounded-2xl font-bold text-sm tracking-wide transition-all duration-200 ${plan.popular ? "bg-gradient-to-b from-[#e2f7c1] to-[#8bdd0a] hover:bg-[#68c617] text-[#031d10] shadow-[0_4px_12px_rgba(118,225,27,0.25)] hover:scale-[1.01]" : "bg-white border border-[#7d7d7d] text-[#1f1f1f] hover:bg-zinc-50 hover:border-zinc-300"
                                     }`}
                             >
                                 {plan.buttonText}
@@ -227,6 +132,8 @@ export default function Price() {
                         </motion.div>
                     ))}
                 </div>
+
+                <HowCreditsWorkCard variant="light" />
             </div>
         </section>
     )

@@ -7,7 +7,7 @@ const Pricingdocuments: Array<{ question: string; answer: string }> = [
     },
     {
         "question": "What happens if I choose annual billing?",
-        "answer": "Annual billing gives you 20% savings compared to paying monthly while keeping access to the exact same features. It's the most cost-effective option for teams planning long-term growth.",
+        "answer": "Annual billing saves you up to 21% compared to paying monthly while keeping access to the exact same features. It's the most cost-effective option for teams planning long-term growth.",
     },
     {
         "question": "Is there a free trial?",

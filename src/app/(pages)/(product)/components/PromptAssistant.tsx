@@ -34,9 +34,9 @@ Competitive Positioning (/compare/*):
 - vs. Apollo.io & Sales Navigator: Automates the multi-step outreach execution and conversation triage that database tools leave manual.
 
 Pricing & Plans (/pricing):
-- Starter: $21/mo ($15/mo billed annually) - 1 account, 1 active campaign, ConvoBox, basic analytics, Zapier CRM sync.
-- Growth: $59/mo ($49/mo billed annually) - 3 accounts, unlimited campaigns, advanced AI, native CRM sync.
-- Enterprise: $129/mo ($99/mo billed annually) - 7 accounts, custom AI workflows, API/webhooks, dedicated manager.
+- Starter: $21/mo ($199/year — Save 21%), 1,000 Credits/mo - 1 LinkedIn account, 1 active campaign, AI Outreach Writer, AI Content Generation (Free), Lead Extractor, Post Engagement Automation, up to 500 contacts/mo export.
+- Growth: $59/mo ($559/year — Save 21%), 3,000 Credits/mo - 3 LinkedIn accounts, unlimited campaigns, Advanced AI Personalization, Sequence Branching, Unified Inbox, Integrations & API, up to 1,500 contacts/mo export.
+- Enterprise: $129/mo ($1,239/year — Save 20%), 8,000 Credits/mo - 7 LinkedIn accounts, unlimited campaigns, Custom AI Workflows, AI Health Monitoring, SSO / SAML Authentication, Dedicated Success Manager, up to 4,000 contacts/mo export.
 - All plans include a 14-day free trial with full feature access.
 
 Integrations & API (/resources/api-documentation):

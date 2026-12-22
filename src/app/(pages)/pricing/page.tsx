@@ -59,7 +59,7 @@ export default function PricingSection() {
                 "priceValidUntil": "2027-12-31",
                 "availability": "https://schema.org/InStock",
                 "url": "https://networkup.io/pricing",
-                "description": "For solo founders and individuals starting outreach. 1 account, AI outreach writer, unified inbox."
+                "description": "Designed for individuals and small businesses starting with LinkedIn prospecting and outreach. 1 LinkedIn account, 1 active campaign, 1,000 monthly credits, and up to 500 database exports per month."
             },
             {
                 "@type": "Offer",
@@ -69,7 +69,7 @@ export default function PricingSection() {
                 "priceValidUntil": "2027-12-31",
                 "availability": "https://schema.org/InStock",
                 "url": "https://networkup.io/pricing",
-                "description": "For growing sales teams. 3 accounts, unlimited campaigns, AI health monitoring, CRM sync."
+                "description": "Designed for growing businesses and professional sales teams. 3 LinkedIn accounts, unlimited campaigns, 3,000 monthly credits, and up to 1,500 database exports per month."
             },
             {
                 "@type": "Offer",
@@ -79,7 +79,7 @@ export default function PricingSection() {
                 "priceValidUntil": "2027-12-31",
                 "availability": "https://schema.org/InStock",
                 "url": "https://networkup.io/pricing",
-                "description": "For agencies and large sales organizations. 7 LinkedIn accounts, custom AI workflows, SSO, dedicated success manager."
+                "description": "Designed for agencies and organizations at scale. 7 LinkedIn accounts, unlimited campaigns, 8,000 monthly credits, SSO / SAML, dedicated success manager, and up to 4,000 database exports per month."
             }
         ]
     };
@@ -101,7 +101,7 @@ export default function PricingSection() {
                 "name": "What happens if I choose annual billing?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Annual billing gives you 20% savings compared to paying monthly while keeping access to the exact same features. It's the most cost-effective option for teams planning long-term growth."
+                    "text": "Annual billing saves you up to 21% compared to paying monthly while keeping access to the exact same features. It's the most cost-effective option for teams planning long-term growth."
                 }
             },
             {
